@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14213d"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<title>One Piece Trivia</title>
+<style>
+:root{--bg:#14213d;--card:#1f3158;--ink:#fdf6e3;--mut:#9fb0d0;--gold:#fcbf49;--ok:#52b788;--bad:#e5586e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.4 -apple-system,system-ui,sans-serif;padding:env(safe-area-inset-top) 14px 40px}
+main{max-width:640px;margin:0 auto}h1{font-size:26px;margin:18px 0 4px}h2{font-size:15px;color:var(--gold);text-transform:uppercase;letter-spacing:.08em;margin:22px 0 8px}
+.mut{color:var(--mut);font-size:15px}button,select,input{font:inherit}
+button{background:var(--card);color:var(--ink);border:0;border-radius:14px;padding:14px 16px;width:100%;text-align:left;margin:0 0 8px;display:flex;justify-content:space-between;gap:8px}
+button.pri{background:var(--gold);color:#14213d;font-weight:700;justify-content:center;text-align:center}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row button{width:auto;flex:1;justify-content:center;text-align:center;min-width:70px}
+.on{outline:3px solid var(--gold)}.q{font-size:22px;margin:16px 0}.tag{font-size:13px;color:var(--mut)}
+input[type=text]{width:100%;padding:16px;border-radius:14px;border:2px solid var(--mut);background:#0d1630;color:var(--ink);font-size:22px}
+.res{padding:14px;border-radius:14px;margin:14px 0;font-size:20px}.ok{background:#1d4a38}.bad{background:#58232f}
+.bar{height:6px;background:#0d1630;border-radius:3px;margin:10px 0}.bar i{display:block;height:6px;background:var(--gold);border-radius:3px}
+.pill{font-size:14px;color:var(--mut)}
+</style></head><body><main id="app"></main>
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s),app=$('#app'),LV=['','Easy','Medium','Hard','Expert'];
+const S=JSON.parse(localStorage.opq||'{"players":["Player 1"],"cur":"Player 1","prog":{}}');
+const save=()=>localStorage.opq=JSON.stringify(S);
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const ok=(q,g)=>norm(g)&&[q.a,...q.acc].some(x=>norm(x)===norm(g));
+function lev(a,b){const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]!=b[j-1]));p=t}}return d[b.length]}
+const P=()=>S.prog[S.cur]||(S.prog[S.cur]={});
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let cfg={arc:null,lvl:0,n:10},run=null;
+const qs=a=>OP.questions.filter(q=>(a==='all'||a==='missed'?true:q.arc===a)&&(!cfg.lvl||q.lvl===cfg.lvl)&&(a!=='missed'||(P()[q.id]&&P()[q.id].last===0)));
+function home(){const sagas=[...new Set(OP.arcs.map(a=>a.saga))];
+ let h=`<h1>🏴‍☠️ One Piece Trivia</h1><div class="mut">Type the answer. Spelling counts.</div>
+ <h2>Who's playing</h2><div class="row">${S.players.map(p=>`<button class="${p==S.cur?'on':''}" onclick="who('${p.replace(/'/g,"\\'")}')">${p}</button>`).join('')}<button onclick="addP()">＋ Add</button></div>
+ <h2>Level</h2><div class="row">${['All','Easy','Medium','Hard','Expert'].map((n,i)=>`<button class="${cfg.lvl==i?'on':''}" onclick="cfg.lvl=${i};home()">${n}</button>`).join('')}</div>
+ <h2>Questions per round</h2><div class="row">${[5,10,20,0].map(n=>`<button class="${cfg.n==n?'on':''}" onclick="cfg.n=${n};home()">${n||'All'}</button>`).join('')}</div>
+ <h2>Quick play</h2><button class="pri" onclick="start('all')">Mix of every arc (${qs('all').length})</button>
+ <button onclick="start('missed')"><span>Redo my missed ones</span><span class="pill">${qs('missed').length}</span></button>`;
+ for(const s of sagas){h+=`<h2>${s}</h2>`;for(const a of OP.arcs.filter(x=>x.saga===s)){const l=qs(a.id),all=OP.questions.filter(q=>q.arc===a.id),mastered=all.filter(q=>P()[q.id]&&P()[q.id].last===1).length;
+  h+=`<button ${l.length?`onclick="start('${a.id}')"`:'disabled style="opacity:.4"'}><span>${a.name}<br><span class="pill">${l.length?mastered+' of '+all.length+' mastered':'no questions yet'}</span></span><span class="pill">${l.length}</span></button>`}}
+ app.innerHTML=h+`<p class="mut">Questions updated ${OP.built}. Works offline once opened.</p>`}
+function who(p){S.cur=p;save();home()}function addP(){const n=prompt('Name?');if(n&&!S.players.includes(n)){S.players.push(n);S.cur=n;save()}home()}
+function start(a){let l=shuf(qs(a));if(cfg.n)l=l.slice(0,cfg.n);if(!l.length)return;run={a,l,i:0,right:0,miss:[]};ask()}
+function ask(){const q=run.l[run.i],arc=OP.arcs.find(x=>x.id===q.arc).name;
+ app.innerHTML=`<div class="bar"><i style="width:${run.i/run.l.length*100}%"></i></div><div class="tag">${run.i+1} / ${run.l.length} · ${arc} · ${LV[q.lvl]}</div><div class="q">${q.q}</div>
+ <form onsubmit="return grade(event)"><input type="text" id="g" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" placeholder="Your answer"><br><br><button class="pri" type="submit">Check</button></form>
+ <button onclick="giveUp()" style="justify-content:center;background:none;color:var(--mut)">I don't know</button><button onclick="home()" style="justify-content:center;background:none;color:var(--mut)">Quit round</button>`;$('#g').focus()}
+function finish(q,right,g,close){const p=P();p[q.id]={last:right?1:0,n:((p[q.id]||{}).n||0)+1};save();if(right)run.right++;else run.miss.push(q);
+ app.innerHTML=`<div class="tag">${q.src}</div><div class="q">${q.q}</div><div class="res ${right?'ok':'bad'}">${right?'✅ Correct!':(g?(close?'Close, but the spelling is off.':'Not quite.'):'Answer:')}<br><b>${q.a}</b>${!right&&g?`<br><span class="pill">You typed: ${g.replace(/</g,'&lt;')}</span>`:''}</div>
+ <button class="pri" onclick="nextQ()" id="nx">${run.i+1<run.l.length?'Next':'See results'}</button>`;$('#nx').focus()}
+function grade(e){e.preventDefault();const q=run.l[run.i],g=$('#g').value.trim();if(!g)return false;const r=ok(q,g);finish(q,r,g,!r&&[q.a,...q.acc].some(x=>lev(norm(x),norm(g))<=2));return false}
+function giveUp(){finish(run.l[run.i],false,'')}
+function nextQ(){run.i++;run.i<run.l.length?ask():done()}
+function done(){const pct=Math.round(run.right/run.l.length*100);app.innerHTML=`<h1>${run.right} / ${run.l.length}</h1><div class="mut">${pct>=90?'Pirate King material! 👑':pct>=60?'Strong crew!':'Keep sailing, you will get it.'}</div>
+ ${run.miss.length?`<h2>Review these</h2>`+run.miss.map(q=>`<div class="res bad" style="font-size:16px">${q.q}<br><b>${q.a}</b></div>`).join(''):''}
+ ${run.miss.length?`<button class="pri" onclick="run={a:'x',l:shuf(run.miss),i:0,right:0,miss:[]};ask()">Retry the missed ones</button>`:''}<button onclick="home()" style="justify-content:center">Back to arcs</button>`}
+home();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>

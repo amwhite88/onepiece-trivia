@@ -1,0 +1,386 @@
+[
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "What is the name of the Devil Fruit that Luffy eats, which turns his body into rubber?",
+  "a": "Gomu Gomu no Mi",
+  "accept": [],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-001"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "Which pirate captain gives Luffy his straw hat?",
+  "a": "Shanks",
+  "accept": [
+   "Red Hair Shanks"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-002"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "What is the name of the punch Luffy uses to blast the Lord of the Coast away when he sets out to sea?",
+  "a": "Gomu Gomu no Pistol",
+  "accept": [],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-003"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "Which swordsman does Luffy decide to recruit after hearing about him from Koby?",
+  "a": "Roronoa Zoro",
+  "accept": [
+   "Zoro"
+  ],
+  "src": "Ch. 2",
+  "verified": true,
+  "id": "romance-dawn-004"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "Which timid boy, a member of Alvida's crew, dreams of becoming a Marine?",
+  "a": "Koby",
+  "accept": [],
+  "src": "Ch. 2",
+  "verified": true,
+  "id": "romance-dawn-005"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "What is the name of the village where Luffy grows up?",
+  "a": "Foosha Village",
+  "accept": [
+   "Foosha"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-006"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "Which Marine captain, who has an axe in place of his right hand, rules over the base where Zoro is held?",
+  "a": "Morgan",
+  "accept": [
+   "Axe-Hand Morgan"
+  ],
+  "src": "Ch. 4",
+  "verified": true,
+  "id": "romance-dawn-007"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "How many swords does Zoro fight with?",
+  "a": "three",
+  "accept": [
+   "3"
+  ],
+  "src": "Ch. 5",
+  "verified": true,
+  "id": "romance-dawn-008"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What is the name of the woman who runs the bar in Foosha Village?",
+  "a": "Makino",
+  "accept": [],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-009"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "Which mountain bandit humiliates Shanks in the bar and later kidnaps Luffy?",
+  "a": "Higuma",
+  "accept": [],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-010"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What is the name of the giant Sea King that bites off Shanks's arm?",
+  "a": "Lord of the Coast",
+  "accept": [
+   "Local Sea Monster",
+   "The Lord of the Coast"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-011"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What is the name of Morgan's spoiled son, who breaks his promise to Zoro?",
+  "a": "Helmeppo",
+  "accept": [],
+  "src": "Ch. 3",
+  "verified": true,
+  "id": "romance-dawn-012"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What is the name of the little girl who brings Zoro rice balls?",
+  "a": "Rika",
+  "accept": [],
+  "src": "Ch. 3",
+  "verified": true,
+  "id": "romance-dawn-013"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What is the name of the town where the Marine base holding Zoro is located?",
+  "a": "Shells Town",
+  "accept": [
+   "Shell Town"
+  ],
+  "src": "Ch. 3",
+  "verified": true,
+  "id": "romance-dawn-014"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What is the name of the girl Zoro swore to surpass in swordsmanship as a child, who later dies after falling down the stairs?",
+  "a": "Kuina",
+  "accept": [],
+  "src": "Ch. 5",
+  "verified": true,
+  "id": "romance-dawn-015"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What is the name of the attack Luffy uses to launch himself up onto the roof of the Marine base?",
+  "a": "Gomu Gomu no Rocket",
+  "accept": [],
+  "src": "Ch. 4",
+  "verified": true,
+  "id": "romance-dawn-016"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "Which arm does Shanks lose saving Luffy?",
+  "a": "left",
+  "accept": [
+   "left arm"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-017"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "What was the name of Helmeppo's pet wolf that Zoro killed?",
+  "a": "Soro",
+  "accept": [],
+  "src": "Ch. 3",
+  "verified": true,
+  "id": "romance-dawn-018"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "What is the name of the mayor of Foosha Village?",
+  "a": "Woop Slap",
+  "accept": [],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-019"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "Which Red Hair Pirate shoots in the head a bandit who points a gun at Shanks?",
+  "a": "Lucky Roux",
+  "accept": [
+   "Roux"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-020"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "How many berries is the bounty that Higuma boasts about in the bar?",
+  "a": "8,000,000",
+  "accept": [
+   "8 million",
+   "8000000"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-021"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "The Marine base where Zoro is held is which numbered Branch?",
+  "a": "153rd Branch",
+  "accept": [
+   "153rd",
+   "153"
+  ],
+  "src": "Ch. 3",
+  "verified": true,
+  "id": "romance-dawn-022"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "Which Marine lieutenant junior grade is hit by Morgan for refusing to kill Rika?",
+  "a": "Rokkaku",
+  "accept": [],
+  "src": "Ch. 4",
+  "verified": true,
+  "id": "romance-dawn-023"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "Over how many years did Koby build the small boat that Alvida destroys?",
+  "a": "two",
+  "accept": [
+   "2"
+  ],
+  "src": "Ch. 2",
+  "verified": true,
+  "id": "romance-dawn-024"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 4,
+  "q": "In Zoro's flashback, which numbered victory over Zoro does Kuina claim in their night duel with real katana?",
+  "a": "2001st",
+  "accept": [
+   "2001"
+  ],
+  "src": "Ch. 5",
+  "verified": true,
+  "id": "romance-dawn-026"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 4,
+  "q": "What is the name of Rika's mother?",
+  "a": "Ririka",
+  "accept": [],
+  "src": "Ch. 4",
+  "verified": true,
+  "id": "romance-dawn-027"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 4,
+  "q": "What is the name of the bar in Foosha Village where Shanks and his crew drink?",
+  "a": "Partys Bar",
+  "accept": [
+   "Party's Bar"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "romance-dawn-028"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 4,
+  "q": "Which Marine seaman recruit knocks Morgan's statue against the building while raising it on the roof?",
+  "a": "Ukkari",
+  "accept": [],
+  "src": "Ch. 4",
+  "verified": true,
+  "id": "romance-dawn-029"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "What can Luffy never do again after eating the Gomu Gomu no Mi?",
+  "a": "swim",
+  "accept": [
+   "swimming",
+   "He can't swim"
+  ],
+  "src": "Ch. 1",
+  "verified": false,
+  "id": "romance-dawn-030"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "Which Red Hair Pirate, Shanks's first mate, gently reminds Luffy that there are many dangers at sea?",
+  "a": "Benn Beckman",
+  "accept": [
+   "Beckman",
+   "Ben Beckman"
+  ],
+  "src": "Ch. 1",
+  "verified": false,
+  "id": "romance-dawn-031"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What did Luffy hide inside to survive a whirlpool before Koby found him?",
+  "a": "a barrel",
+  "accept": [
+   "barrel"
+  ],
+  "src": "Ch. 2",
+  "verified": false,
+  "id": "romance-dawn-032"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "What did Rika use instead of salt when she made rice balls for Zoro?",
+  "a": "sugar",
+  "accept": [],
+  "src": "Ch. 3",
+  "verified": false,
+  "id": "romance-dawn-033"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "What is the name of the restaurant in Shells Town where Luffy and Koby talk about Zoro and Morgan?",
+  "a": "Food Foo",
+  "accept": [
+   "Foodfoo"
+  ],
+  "src": "Ch. 3",
+  "verified": false,
+  "id": "romance-dawn-034"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "What is the name of the sword Kuina uses against Zoro in their night duel?",
+  "a": "Wado Ichimonji",
+  "accept": [
+   "Wado Ichimon-ji",
+   "Wadou Ichimonji"
+  ],
+  "src": "Ch. 5",
+  "verified": false,
+  "id": "romance-dawn-035"
+ }
+]

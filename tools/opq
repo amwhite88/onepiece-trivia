@@ -1,0 +1,55 @@
+#!/usr/bin/env node
+// opq: the only way to change One Piece trivia data. Zero dependencies.
+const fs=require('fs'),path=require('path'),http=require('http'),os=require('os');
+const ROOT=path.resolve(__dirname,'..'),D=p=>path.join(ROOT,'data',p);
+const LV={1:'easy',2:'medium',3:'hard',4:'expert'};
+const rd=f=>JSON.parse(fs.readFileSync(f,'utf8'));
+const arcs=()=>rd(D('arcs.json')).arcs;
+const qf=a=>D('questions/'+a+'.json');
+const load=a=>fs.existsSync(qf(a))?rd(qf(a)):[];
+const save=(a,l)=>fs.writeFileSync(qf(a),JSON.stringify(l,null,1)+'\n');
+const all=()=>arcs().flatMap(a=>load(a.id));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+// Matching rule: ignores case, spaces, hyphens, punctuation, accent marks. Letters must be right.
+const match=(q,g)=>[q.a,...(q.accept||[])].some(x=>norm(x)===norm(g)&&norm(g)!=='');
+const MC=/\b(which of the following|choose|pick one|\(a\)|a\)\s|true or false)\b/i;
+const args=process.argv.slice(2),cmd=args.shift();
+const opt=(n,d)=>{const i=args.indexOf('--'+n);return i<0?d:args[i+1]};
+const die=m=>{console.error('error: '+m);process.exit(1)};
+const arcIds=()=>arcs().map(a=>a.id);
+function nextId(a,l){const n=l.reduce((m,q)=>Math.max(m,+q.id.split('-').pop()||0),0)+1;return a+'-'+String(n).padStart(3,'0')}
+function check(q){const e=[];
+ if(!arcIds().includes(q.arc))e.push('unknown arc');
+ if(![1,2,3,4].includes(q.lvl))e.push('lvl must be 1-4');
+ if(!q.q||!q.a)e.push('missing q/a');
+ if(!q.src)e.push('missing src (chapter/episode)');
+ if(MC.test(q.q||''))e.push('looks multiple-choice/true-false');
+ if(q.a&&q.q&&norm(q.q).includes(norm(q.a))&&norm(q.a).length>3)e.push('answer appears in question');
+ return e}
+const C={
+ arcs(){for(const a of arcs()){const l=load(a.id);console.log(a.id.padEnd(22),(a.ch[0]?`ch ${a.ch[0]}-${a.ch[1]??'?'}`:'ch ?').padEnd(14),String(l.length).padStart(3),'qs',a.verified?'':'(arc info unverified)')}},
+ stats(){let T=0,V=0;for(const a of arcs()){const l=load(a.id);const c=[1,2,3,4].map(n=>l.filter(q=>q.lvl==n).length);const v=l.filter(q=>q.verified).length;T+=l.length;V+=v;console.log(a.id.padEnd(22),'E/M/H/X',c.join('/').padEnd(12),`verified ${v}/${l.length}`)}console.log(`TOTAL ${T}, verified ${V}`)},
+ add(){const a=opt('arc'),q={arc:a,lvl:+opt('lvl'),q:opt('q'),a:opt('a'),accept:(opt('accept','')||'').split('|').filter(Boolean),src:opt('src'),verified:false};
+  const e=check(q);if(e.length)die(e.join('; '));const l=load(a);q.id=nextId(a,l);l.push(q);save(a,l);console.log('added',q.id)},
+ // import a JSON array (from a research worker) into inbox review: validates, dedupes, assigns ids
+ import(){const f=args[0];if(!f)die('usage: opq import FILE.json');const items=rd(f);let ok=0,bad=0;const by={};
+  for(const q of items){q.accept=q.accept||[];q.verified=!!q.verified;const e=check(q);const l=by[q.arc]||(by[q.arc]=load(q.arc));
+   if(!e.length&&l.some(x=>norm(x.q)===norm(q.q)))e.push('duplicate');
+   if(e.length){bad++;console.log('REJECT',(q.q||'').slice(0,60),'=>',e.join('; '));continue}
+   q.id=nextId(q.arc,l);l.push(q);ok++}
+  for(const a in by)save(a,by[a]);console.log(`imported ${ok}, rejected ${bad}`)},
+ lint(){let n=0;for(const a of arcs()){const l=load(a.id);const seen=new Set();for(const q of l){const e=check(q);if(q.arc!==a.id)e.push('wrong file');if(seen.has(q.id))e.push('dup id');seen.add(q.id);if(e.length){n++;console.log(q.id,e.join('; '))}}}console.log(n?`${n} problem(s)`:'clean');process.exit(n?1:0)},
+ show(){const a=args[0];if(!a)die('usage: opq show ARC [--unverified]');for(const q of load(a)){if(args.includes('--unverified')&&q.verified)continue;console.log(`${q.id} [${LV[q.lvl]}] ${q.verified?'✓':'?'} ${q.q}\n   => ${q.a}${q.accept.length?'  (also: '+q.accept.join(' | ')+')':''}  [${q.src}]`)}},
+ verify(){const note=opt('src');for(const id of args.filter(x=>!x.startsWith('--')&&x!==note)){const a=id.replace(/-\d+$/,'');const l=load(a);const q=l.find(x=>x.id===id);if(!q){console.log('not found',id);continue}q.verified=true;if(note)q.src=note;save(a,l);console.log('verified',id)}},
+ fix(){const id=args[0],a=id.replace(/-\d+$/,''),l=load(a),q=l.find(x=>x.id===id);if(!q)die('not found');for(const k of['q','a','src'])if(opt(k))q[k]=opt(k);if(opt('lvl'))q.lvl=+opt('lvl');if(opt('accept'))q.accept=opt('accept').split('|').filter(Boolean);q.verified=false;save(a,l);console.log('fixed (now unverified)',id)},
+ rm(){for(const id of args){const a=id.replace(/-\d+$/,'');save(a,load(a).filter(q=>q.id!==id));console.log('removed',id)}},
+ match(){const q=all().find(x=>x.id===args[0]);if(!q)die('not found');console.log(match(q,args[1])?'CORRECT':'WRONG','(expected: '+q.a+')')},
+ build(f){if(f==='--verified-only')args.push(f);const out={arcs:arcs().map(a=>({id:a.id,name:a.name,saga:a.saga})),questions:all().filter(q=>!args.includes('--verified-only')||q.verified).map(q=>({id:q.id,arc:q.arc,lvl:q.lvl,q:q.q,a:q.a,acc:q.accept,src:q.src}))};
+  out.built=new Date().toISOString().slice(0,10);fs.writeFileSync(path.join(ROOT,'site','data.js'),'window.OP='+JSON.stringify(out)+';\n');console.log('built',out.questions.length,'questions')},
+ serve(){C.build();const port=+opt('port',8792);const T={'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.webmanifest':'application/manifest+json'};
+  http.createServer((r,s)=>{let p=r.url.split('?')[0];if(p==='/')p='/index.html';const f=path.join(ROOT,'site',path.normalize(p).replace(/^(\.\.[\/\\])+/,''));if(!f.startsWith(path.join(ROOT,'site'))||!fs.existsSync(f)){s.writeHead(404);return s.end('no')}s.writeHead(200,{'Content-Type':T[path.extname(f)]||'text/plain','Cache-Control':'no-store'});fs.createReadStream(f).pipe(s)}).listen(port,'0.0.0.0',()=>{
+   console.log('this computer: http://127.0.0.1:'+port);for(const l of Object.values(os.networkInterfaces()).flat())if(l.family==='IPv4'&&!l.internal)console.log('same wifi (phone): http://'+l.address+':'+port)})},
+ publish(){const{execSync}=require('child_process');C.build('--verified-only');const sd=path.join(ROOT,'site'),dd=path.join(ROOT,'docs');fs.rmSync(dd,{recursive:true,force:true});fs.cpSync(sd,dd,{recursive:true});C.__done=1;console.log('docs/ updated (verified questions only). Now: git add -A && git commit && git push')},
+ help(){console.log('opq arcs|stats|add|import FILE|lint|show ARC [--unverified]|verify ID.. [--src X]|fix ID|rm ID..|match ID "guess"|build [--verified-only]|publish|serve [--port N]\nlevels: 1 easy 2 medium 3 hard 4 expert')}
+};
+(C[cmd]||C.help)();
