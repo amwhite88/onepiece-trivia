@@ -382,5 +382,138 @@
   "src": "Ch. 5",
   "verified": false,
   "id": "romance-dawn-035"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "What does Luffy dream of becoming?",
+  "a": "Pirate King",
+  "accept": [
+   "King of the Pirates"
+  ],
+  "src": "Ch. 2",
+  "verified": false,
+  "id": "romance-dawn-036"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 1,
+  "q": "In the bar, what does the bandit Higuma smash over Shanks's head?",
+  "a": "a bottle",
+  "accept": [
+   "bottle",
+   "sake bottle"
+  ],
+  "src": "Ch. 1",
+  "verified": false,
+  "id": "romance-dawn-038"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "What kind of weapon does Alvida swing at anyone who disagrees that she is the most beautiful woman at sea?",
+  "a": "iron mace",
+  "accept": [
+   "mace",
+   "iron club",
+   "club",
+   "kanabo"
+  ],
+  "src": "Ch. 2",
+  "verified": false,
+  "id": "romance-dawn-039"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "Koby is stunned by Luffy's dream, because the One Piece is hidden in which dangerous sea?",
+  "a": "Grand Line",
+  "accept": [
+   "the Grand Line"
+  ],
+  "src": "Ch. 2",
+  "verified": false,
+  "id": "romance-dawn-040"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 2,
+  "q": "For how many days had Zoro gone without food when Luffy and Koby find him tied up?",
+  "a": "nine",
+  "accept": [
+   "9",
+   "nine days",
+   "9 days"
+  ],
+  "src": "Ch. 3",
+  "verified": false,
+  "id": "romance-dawn-041"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "In how many days does Helmeppo say he will have Zoro executed, after breaking his promise to free him?",
+  "a": "three",
+  "accept": [
+   "3",
+   "three days",
+   "3 days"
+  ],
+  "src": "Ch. 3",
+  "verified": false,
+  "id": "romance-dawn-042"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "In whose room does Luffy find the three swords he takes to Zoro?",
+  "a": "Helmeppo's",
+  "accept": [
+   "Helmeppo",
+   "Helmeppo's room"
+  ],
+  "src": "Ch. 5",
+  "verified": false,
+  "id": "romance-dawn-043"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 3,
+  "q": "How old is Luffy when he sets out to sea on his own?",
+  "a": "17",
+  "accept": [
+   "seventeen",
+   "17 years old"
+  ],
+  "src": "Ch. 1",
+  "verified": false,
+  "id": "romance-dawn-044"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 4,
+  "q": "Alvida keeps Koby on her crew only because he knows more than the others about what skill?",
+  "a": "navigation",
+  "accept": [
+   "navigating",
+   "navigational knowledge",
+   "navigation skills"
+  ],
+  "src": "Ch. 2",
+  "verified": false,
+  "id": "romance-dawn-045"
+ },
+ {
+  "arc": "romance-dawn",
+  "lvl": 4,
+  "q": "What name is given to the era that began when Gold Roger announced before his execution that he left his treasure for anyone to find?",
+  "a": "Great Pirate Era",
+  "accept": [
+   "Great Age of Piracy",
+   "Great Age of Pirates"
+  ],
+  "src": "Ch. 1",
+  "verified": false,
+  "id": "romance-dawn-047"
  }
 ]

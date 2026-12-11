@@ -12,3 +12,7 @@ Typed answers only (no multiple choice). Study one arc at a time, levels Easy/Me
 - NEVER ask for chapter titles or chapter numbers (Alexandra: "stupid for trivia"). Ask about story, characters, places, abilities, names, numbers. `src` is for checking only.
 - Spoiler order: questions for an arc may only rely on events up to that arc.
 - Alexandra: short, concrete, one step, one question at a time. Never mention prices.
+
+## Size rule
+- Short arcs (<15 chapters): ~40-45 questions. Medium: ~4 per chapter. Long arcs (Wano, Dressrosa): 200+. Mix leans on story/why/how questions, not just names. Levels spread roughly evenly.
+- Order of work per arc: writer subagent -> opq import -> independent verifier subagent (different pages than the writer) -> opq verify/fix/rm -> opq publish -> git push.
