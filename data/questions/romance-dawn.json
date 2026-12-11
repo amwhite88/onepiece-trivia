@@ -320,7 +320,7 @@
    "He can't swim"
   ],
   "src": "Ch. 1",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-030"
  },
  {
@@ -333,7 +333,7 @@
    "Ben Beckman"
   ],
   "src": "Ch. 1",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-031"
  },
  {
@@ -345,7 +345,7 @@
    "barrel"
   ],
   "src": "Ch. 2",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-032"
  },
  {
@@ -355,7 +355,7 @@
   "a": "sugar",
   "accept": [],
   "src": "Ch. 3",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-033"
  },
  {
@@ -367,7 +367,7 @@
    "Foodfoo"
   ],
   "src": "Ch. 3",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-034"
  },
  {
@@ -392,7 +392,7 @@
    "King of the Pirates"
   ],
   "src": "Ch. 2",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-036"
  },
  {
@@ -405,7 +405,7 @@
    "sake bottle"
   ],
   "src": "Ch. 1",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-038"
  },
  {
@@ -420,7 +420,7 @@
    "kanabo"
   ],
   "src": "Ch. 2",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-039"
  },
  {
@@ -432,7 +432,7 @@
    "the Grand Line"
   ],
   "src": "Ch. 2",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-040"
  },
  {
@@ -446,7 +446,7 @@
    "9 days"
   ],
   "src": "Ch. 3",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-041"
  },
  {
@@ -460,7 +460,7 @@
    "3 days"
   ],
   "src": "Ch. 3",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-042"
  },
  {
@@ -473,7 +473,7 @@
    "Helmeppo's room"
   ],
   "src": "Ch. 5",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-043"
  },
  {
@@ -486,7 +486,7 @@
    "17 years old"
   ],
   "src": "Ch. 1",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-044"
  },
  {
@@ -500,7 +500,7 @@
    "navigation skills"
   ],
   "src": "Ch. 2",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-045"
  },
  {
@@ -513,7 +513,7 @@
    "Great Age of Pirates"
   ],
   "src": "Ch. 1",
-  "verified": false,
+  "verified": true,
   "id": "romance-dawn-047"
  }
 ]
