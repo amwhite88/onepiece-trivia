@@ -1,0 +1,4 @@
+# syrup-village more (14 q)
+Pages: oneplacethreads.com chapters 24,25,26,27,29,31,32,33,35,36,38,39,40,41; daddyjim.com (daddyjim.ai redirects) chapters 24,25,27,29,35,36,41; web search snippets (daddyjim Buchi/Kuro pages) for Buchi hypnosis and Kuro hurting own crew.
+Two sources each: Shanks (ch25 both); three swords (ch33 oneplace "all three swords"; search snippet); meat (ch24 both); boulder (36 both); treasure ship (29 both); Buchi (33 + daddyjim snippet); north (29 both); frying pan (35 both, "cooking pan"); own crew (38 + Kuro Shakushi snippet); apple, upside-down (25 both); door (41 both); dwarves (24 both; "tribe" only one source, Q says "group"); two guards (24 both; 27 also says two).
+Unsure: "three swords" second source weak; "his crew" is Kuro's self-slash in ch38-39 (verify wording). Dropped: Kaya slap (one source), Hundred Plans nickname (unconfirmed).

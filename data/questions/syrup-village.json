@@ -841,5 +841,150 @@
   "src": "Ch. 37",
   "verified": true,
   "id": "syrup-village-077"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "Usopp's father sails with which red-haired pirate captain, the man who gave Luffy his straw hat?",
+  "a": "Shanks",
+  "accept": [],
+  "src": "Ch. 25",
+  "verified": true,
+  "id": "syrup-village-078"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "After Nami kicks Zoro his stolen swords, how many swords does he use to beat both Nyaban Brothers in one strike?",
+  "a": "3",
+  "accept": [
+   "three"
+  ],
+  "src": "Ch. 33",
+  "verified": true,
+  "id": "syrup-village-079"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Which Nyaban Brother asks Jango to hypnotize him so he can fight Zoro again?",
+  "a": "Buchi",
+  "accept": [],
+  "src": "Ch. 33",
+  "verified": true,
+  "id": "syrup-village-083"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "In Chapter 29, Luffy and Zoro get lost on their way to help Usopp because they cannot tell which compass direction?",
+  "a": "north",
+  "accept": [
+   "north",
+   "which way is north"
+  ],
+  "src": "Ch. 29",
+  "verified": true,
+  "id": "syrup-village-084"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "When the three boys charge Kuro, which kitchen item does one of them hit him with?",
+  "a": "frying pan",
+  "accept": [
+   "frying pan",
+   "pan",
+   "a frying pan",
+   "cooking pan"
+  ],
+  "src": "Ch. 35",
+  "verified": true,
+  "id": "syrup-village-085"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "When Kuro unleashes his reckless, ultra-fast slashing move, who besides Luffy gets cut?",
+  "a": "his crew",
+  "accept": [
+   "his crew",
+   "his own crew",
+   "his crewmates",
+   "his own men",
+   "his men",
+   "the Black Cat Pirates"
+  ],
+  "src": "Ch. 38",
+  "verified": true,
+  "id": "syrup-village-086"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "In the flashback, Yasopp shows off his aim by shooting what fruit off a barrel?",
+  "a": "apple",
+  "accept": [
+   "an apple"
+  ],
+  "src": "Ch. 25",
+  "verified": true,
+  "id": "syrup-village-087"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "On the day he leaves, Usopp's bag is so huge that he smashes through what part of his house before rolling down the hill?",
+  "a": "door",
+  "accept": [
+   "door",
+   "his door",
+   "the door",
+   "front door"
+  ],
+  "src": "Ch. 41",
+  "verified": true,
+  "id": "syrup-village-088"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "In one of Usopp's tall tales to Kaya, he brings a giant catch to a country of what small people?",
+  "a": "dwarves",
+  "accept": [
+   "dwarves",
+   "dwarfs",
+   "dwarf",
+   "the dwarves"
+  ],
+  "src": "Ch. 24",
+  "verified": true,
+  "id": "syrup-village-089"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "How many bodyguards are posted at the mansion's front gate?",
+  "a": "2",
+  "accept": [
+   "two"
+  ],
+  "src": "Ch. 24",
+  "verified": true,
+  "id": "syrup-village-090"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "How is Luffy hanging from the tree when he surprises Usopp on the cliff?",
+  "a": "upside down",
+  "accept": [
+   "upside-down",
+   "hanging upside down",
+   "head down"
+  ],
+  "src": "Ch. 25",
+  "verified": true,
+  "id": "syrup-village-091"
  }
 ]
