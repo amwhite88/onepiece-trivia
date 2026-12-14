@@ -471,5 +471,159 @@
   "src": "Ch. 12",
   "verified": true,
   "id": "orange-town-043"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "In Buggy's flashback, what did he swap the real Devil Fruit with so he could secretly sell the real one?",
+  "a": "A fake fruit",
+  "accept": [
+   "fake",
+   "a fake",
+   "fake fruit",
+   "a fake Devil Fruit",
+   "fake Devil Fruit",
+   "a counterfeit",
+   "counterfeit",
+   "an imitation"
+  ],
+  "src": "19",
+  "verified": true,
+  "id": "orange-town-044"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "At the end of the arc, what does Nami do to most of Buggy's floating body parts so he cannot put himself back together?",
+  "a": "She ties them down",
+  "accept": [
+   "tied them down",
+   "ties them down",
+   "tie them down",
+   "she tied them down",
+   "tied them up",
+   "ties them up",
+   "tie them up",
+   "binds them",
+   "tied them"
+  ],
+  "src": "Ch. 20",
+  "verified": true,
+  "id": "orange-town-045"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "Besides their treasure, what did Nami steal from some of Buggy's men, leaving them stranded until Zoro picked them up?",
+  "a": "Their boat",
+  "accept": [
+   "boat",
+   "a boat",
+   "their boat",
+   "the boat",
+   "their ship",
+   "their vessel"
+  ],
+  "src": "8",
+  "verified": true,
+  "id": "orange-town-046"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "What does Nami secretly plan to do to Buggy's crew at the tavern party?",
+  "a": "Drink them under the table",
+  "accept": [
+   "out-drink them",
+   "outdrink them",
+   "drink them under the table",
+   "get them drunk",
+   "make them drunk",
+   "drink more than them",
+   "out drink them"
+  ],
+  "src": "Ch. 10",
+  "verified": true,
+  "id": "orange-town-047"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "When Buggy's pirates are about to shoot Luffy down, what does Nami claim he is to her?",
+  "a": "Her boss",
+  "accept": [
+   "boss",
+   "my boss",
+   "the boss"
+  ],
+  "src": "8",
+  "verified": true,
+  "id": "orange-town-049"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "When Nami trembles at the tavern, Luffy says a true pirate must be ready to risk what?",
+  "a": "His own life",
+  "accept": [
+   "life",
+   "their life",
+   "their own life",
+   "your life",
+   "your own life",
+   "his life",
+   "own life"
+  ],
+  "src": "10",
+  "verified": true,
+  "id": "orange-town-050"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "How many knives does Buggy's flying hand hold when he sends it at Luffy and it pierces Luffy's straw hat in the street fight?",
+  "a": "3",
+  "accept": [
+   "three",
+   "3 knives",
+   "three knives"
+  ],
+  "src": "Ch. 18",
+  "verified": true,
+  "id": "orange-town-051"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "Besides money, which fruit does Nami say she cares about?",
+  "a": "Tangerines",
+  "accept": [
+   "tangerine",
+   "mikan",
+   "mikans",
+   "mandarin",
+   "mandarins"
+  ],
+  "src": "9",
+  "verified": true,
+  "id": "orange-town-052"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What is Zoro doing inside the mayor's house when a Buggy Ball destroys it?",
+  "a": "Sleeping",
+  "accept": [
+   "asleep",
+   "sleep",
+   "he is sleeping",
+   "napping",
+   "taking a nap",
+   "he was asleep",
+   "he was sleeping"
+  ],
+  "src": "Ch. 14",
+  "verified": true,
+  "id": "orange-town-053"
  }
 ]
