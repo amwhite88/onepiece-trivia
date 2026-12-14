@@ -1,0 +1,1146 @@
+[
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Luffy's drawing of the crew's new flag is awful. Which long-nosed crewmate redraws it so it can be painted on the sails?",
+  "a": "Usopp",
+  "accept": [],
+  "src": "Ch. 42",
+  "verified": true,
+  "id": "baratie-001"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "After shattering a big rock at sea with the ship's cannon, the long-nosed boy is given which crew position by Luffy?",
+  "a": "Sniper",
+  "accept": [
+   "The sniper"
+  ],
+  "src": "Ch. 42",
+  "verified": true,
+  "id": "baratie-002"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Two bounty hunters visit the crew. One seems to be dying, but Nami says he only has which illness?",
+  "a": "Scurvy",
+  "accept": [],
+  "src": "Ch. 42",
+  "verified": true,
+  "id": "baratie-003"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "What is the name of the blond sous chef who humiliates a Marine at the floating restaurant?",
+  "a": "Sanji",
+  "accept": [],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-005"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Who is the head chef of the floating restaurant, who makes Luffy work off a debt?",
+  "a": "Zeff",
+  "accept": [],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-006"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Which Devil Fruit lets Luffy inflate his body to bat a cannonball back toward a Marine?",
+  "a": "Gomu Gomu no Mi",
+  "accept": [],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-007"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Which Marine lieutenant, nicknamed Iron Fist, fires a cannonball at the crew's ship after saying he is off duty?",
+  "a": "Fullbody",
+  "accept": [],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-008"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "When the fleet admiral threatens the restaurant, Luffy stands up and says he will become what?",
+  "a": "Pirate King",
+  "accept": [
+   "The Pirate King",
+   "King of the Pirates"
+  ],
+  "src": "Ch. 48",
+  "verified": true,
+  "id": "baratie-009"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "What fresh fruit is fed to the sick bounty hunter to cure him?",
+  "a": "Limes",
+  "accept": [
+   "Lime"
+  ],
+  "src": "Ch. 42",
+  "verified": true,
+  "id": "baratie-010"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "To pay for the damage, how long must Luffy work at the floating restaurant?",
+  "a": "One year",
+  "accept": [
+   "1 year",
+   "A year",
+   "1",
+   "12 months"
+  ],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-011"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "To get back at the waiter, the Marine drops which insect into his own soup?",
+  "a": "Fly",
+  "accept": [
+   "A fly"
+  ],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-012"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Which starving pirate officer escapes Marine custody, shoots a Marine, and demands food at the restaurant?",
+  "a": "Gin",
+  "accept": [],
+  "src": "Ch. 44",
+  "verified": true,
+  "id": "baratie-013"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Which cook serves the starving prisoner with fake politeness, then knocks him down when he offers to pay with bullets?",
+  "a": "Patty",
+  "accept": [],
+  "src": "Ch. 44",
+  "verified": true,
+  "id": "baratie-014"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Which pirate fleet admiral arrives in a battered galleon and demands the floating restaurant for himself?",
+  "a": "Don Krieg",
+  "accept": [
+   "Krieg"
+  ],
+  "src": "Ch. 46",
+  "verified": true,
+  "id": "baratie-015"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Nami pushes two men overboard and sails away in which ship?",
+  "a": "Going Merry",
+  "accept": [
+   "Merry"
+  ],
+  "src": "Ch. 49",
+  "verified": true,
+  "id": "baratie-016"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "A single man wiped out most of the fleet admiral's army. Who is he?",
+  "a": "Dracule Mihawk",
+  "accept": [
+   "Mihawk",
+   "Hawk-Eye",
+   "Hawkeye",
+   "Hawk Eyes"
+  ],
+  "src": "Ch. 48",
+  "verified": true,
+  "id": "baratie-017"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "The floating restaurant is built in the shape of which animal?",
+  "a": "Fish",
+  "accept": [
+   "A fish"
+  ],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-018"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "The fleet admiral's men are survivors who sailed into which famously deadly sea?",
+  "a": "Grand Line",
+  "accept": [
+   "The Grand Line"
+  ],
+  "src": "Ch. 47",
+  "verified": true,
+  "id": "baratie-019"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Nami quietly pockets a wanted poster that belongs to the bounty hunters. Whose face is on it?",
+  "a": "Arlong",
+  "accept": [],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-020"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "How long had the escaped prisoner gone without food?",
+  "a": "Three days",
+  "accept": [
+   "3 days",
+   "Three",
+   "3"
+  ],
+  "src": "Ch. 44",
+  "verified": true,
+  "id": "baratie-021"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "The bounty hunter who first attacks the crew and is quickly beaten later recommends the floating restaurant. Who is he?",
+  "a": "Johnny",
+  "accept": [],
+  "src": "Ch. 42",
+  "verified": true,
+  "id": "baratie-022"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "When the blond cook calls the green-haired fighter a fool for chasing a dangerous man, he says he gave up his life the day he vowed to become what?",
+  "a": "World's Greatest Swordsman",
+  "accept": [
+   "Greatest Swordsman",
+   "Worlds Greatest Swordsman"
+  ],
+  "src": "Ch. 49",
+  "verified": true,
+  "id": "baratie-023"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "The two bounty hunters were once partners with which of Luffy's crew?",
+  "a": "Zoro",
+  "accept": [
+   "Roronoa Zoro"
+  ],
+  "src": "Ch. 42",
+  "verified": true,
+  "id": "baratie-024"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "About how many men did the fleet admiral's armada have before it sailed into the deadly sea?",
+  "a": "5,000",
+  "accept": [
+   "5000",
+   "Five thousand",
+   "5000 men"
+  ],
+  "src": "Ch. 45",
+  "verified": true,
+  "id": "baratie-026"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "The fleet admiral shrugs off a point-blank shot because he secretly wears what under his clothes?",
+  "a": "Armor",
+  "accept": [
+   "Armour",
+   "Suit of armor"
+  ],
+  "src": "Ch. 47",
+  "verified": true,
+  "id": "baratie-027"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Which bounty hunter was the one thought to be dying?",
+  "a": "Yosaku",
+  "accept": [],
+  "src": "Ch. 42",
+  "verified": true,
+  "id": "baratie-028"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "What fearsome epithet does the fleet admiral use for the old head chef when he realizes he is still alive?",
+  "a": "Red Leg",
+  "accept": [
+   "Red-Leg",
+   "Red Leg Zeff"
+  ],
+  "src": "Ch. 47",
+  "verified": true,
+  "id": "baratie-029"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "About how many men of the fleet admiral's army were still alive after the deadly sea?",
+  "a": "100",
+  "accept": [
+   "A hundred",
+   "One hundred",
+   "100 men"
+  ],
+  "src": "Ch. 47",
+  "verified": true,
+  "id": "baratie-030"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "On which day of their voyage into the deadly sea did the lone man nearly annihilate the fleet?",
+  "a": "Seventh day",
+  "accept": [
+   "7th",
+   "7",
+   "Seventh",
+   "Day 7",
+   "Day seven",
+   "Seven"
+  ],
+  "src": "Ch. 48",
+  "verified": true,
+  "id": "baratie-031"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "After feeding the starving officer, what does the blond cook toss into the sea to hide the evidence?",
+  "a": "Plate",
+  "accept": [
+   "The plate"
+  ],
+  "src": "Ch. 45",
+  "verified": true,
+  "id": "baratie-034"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Which cook warns that the fleet admiral has a history of betrayal just before the blond cook brings him food?",
+  "a": "Carne",
+  "accept": [],
+  "src": "Ch. 46",
+  "verified": true,
+  "id": "baratie-035"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "How long after the prisoner sailed away did the fleet admiral's battered galleon arrive?",
+  "a": "Two days",
+  "accept": [
+   "2 days",
+   "Two",
+   "2"
+  ],
+  "src": "Ch. 46",
+  "verified": true,
+  "id": "baratie-036"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Alone on the ship, in tears, Nami says she just wants to be free. Which name does she say?",
+  "a": "Bell-mère",
+  "accept": [
+   "Bellemere",
+   "Bell-mere",
+   "Belle-mere"
+  ],
+  "src": "Ch. 50",
+  "verified": true,
+  "id": "baratie-037"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "What is the name of the black sword Mihawk draws to face Zoro?",
+  "a": "Yoru",
+  "accept": [],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-038"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "After his defeat, Zoro vows never to lose again until he beats Mihawk. What title does he want to hold?",
+  "a": "World's Greatest Swordsman",
+  "accept": [
+   "Greatest Swordsman",
+   "Worlds Greatest Swordsman",
+   "best swordsman in the world",
+   "strongest swordsman in the world"
+  ],
+  "src": "Ch. 52",
+  "verified": true,
+  "id": "baratie-039"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Which armored man in Krieg's crew boasts that he has never bled in a fight?",
+  "a": "Pearl",
+  "accept": [],
+  "src": "Ch. 54",
+  "verified": true,
+  "id": "baratie-041"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "When the armored man goes wild, Sanji tells the chefs that a cook must never be afraid of what?",
+  "a": "fire",
+  "accept": [],
+  "src": "Ch. 55",
+  "verified": true,
+  "id": "baratie-042"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Sanji dreams of finding a legendary sea that holds every kind of fish from all the oceans. What is it called?",
+  "a": "All Blue",
+  "accept": [],
+  "src": "Ch. 56",
+  "verified": true,
+  "id": "baratie-043"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "What was the name of the pirate crew Zeff once captained, before he became head chef of the Baratie?",
+  "a": "Cook Pirates",
+  "accept": [
+   "The Cook Pirates",
+   "Cook Pirate Crew"
+  ],
+  "src": "Ch. 56",
+  "verified": true,
+  "id": "baratie-044"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Stranded on the rock, Zeff survived by eating part of his own body so Sanji could keep the food. Which part?",
+  "a": "leg",
+  "accept": [
+   "his leg",
+   "right leg",
+   "his right leg",
+   "a leg"
+  ],
+  "src": "Ch. 58",
+  "verified": true,
+  "id": "baratie-045"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Sanji will not use his hands in a fight, because a chef's hands are his tools. What does he fight with instead?",
+  "a": "legs",
+  "accept": [
+   "leg",
+   "feet",
+   "foot",
+   "his legs",
+   "his feet",
+   "kicks",
+   "kicking",
+   "kick"
+  ],
+  "src": "Ch. 55",
+  "verified": true,
+  "id": "baratie-046"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "How many swords does Zoro draw against Mihawk?",
+  "a": "three",
+  "accept": [
+   "3"
+  ],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-047"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Mihawk blocks Zoro's blades with a small weapon hanging on his neck. What is it?",
+  "a": "knife",
+  "accept": [
+   "a knife",
+   "small knife",
+   "a small knife",
+   "pocket knife"
+  ],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-048"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Mihawk says Zoro is like which animal that has never left its well?",
+  "a": "frog",
+  "accept": [
+   "a frog"
+  ],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-049"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "The Straw Hats agree to head for the Grand Line once their crew reaches how many members?",
+  "a": "five",
+  "accept": [
+   "5"
+  ],
+  "src": "Ch. 52",
+  "verified": true,
+  "id": "baratie-050"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "What job does Luffy do at the floating restaurant to pay off his debt to Zeff?",
+  "a": "waiter",
+  "accept": [
+   "a waiter",
+   "wait tables",
+   "waiting tables",
+   "serving tables"
+  ],
+  "src": "Ch. 43",
+  "verified": true,
+  "id": "baratie-051"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "What belonging of Zeff's does Krieg want to read to prepare his crew for the Grand Line?",
+  "a": "logbook",
+  "accept": [
+   "log book",
+   "Zeff's logbook"
+  ],
+  "src": "Ch. 53",
+  "verified": true,
+  "id": "baratie-052"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Who holds a gun to Zeff's head and orders Sanji off the ship?",
+  "a": "Gin",
+  "accept": [],
+  "src": "Ch. 55",
+  "verified": true,
+  "id": "baratie-053"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "When Mihawk asks Luffy his goal, what does Luffy answer?",
+  "a": "Pirate King",
+  "accept": [
+   "to be Pirate King",
+   "King of the Pirates"
+  ],
+  "src": "Ch. 52",
+  "verified": true,
+  "id": "baratie-055"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "After Zoro's duel, Usopp goes off to fetch which crewmate?",
+  "a": "Nami",
+  "accept": [],
+  "src": "Ch. 52",
+  "verified": true,
+  "id": "baratie-056"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Mihawk's last attack breaks some of Zoro's swords. Which sword survives?",
+  "a": "Wado Ichimonji",
+  "accept": [
+   "Wado",
+   "Wadou Ichimonji"
+  ],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-057"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Two Baratie cooks attack Krieg using the restaurant's detachable fish-head boat. What is that boat called?",
+  "a": "Sabagashira",
+  "accept": [
+   "Sabagashira No. 1",
+   "Sabagashira Number 1",
+   "Sabagashira Number One",
+   "Sabagashira I",
+   "Mackerel Head",
+   "Mackerel Head No. 1"
+  ],
+  "src": "Ch. 53",
+  "verified": true,
+  "id": "baratie-058"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "What was Zeff's pirate nickname, which he declares finished after his sacrifice?",
+  "a": "Red Leg Zeff",
+  "accept": [
+   "Red Leg",
+   "Red-Leg Zeff"
+  ],
+  "src": "Ch. 57",
+  "verified": true,
+  "id": "baratie-060"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "After how many days stranded on the rock were Sanji and Zeff rescued?",
+  "a": "85",
+  "accept": [
+   "eighty-five",
+   "eighty five",
+   "85 days"
+  ],
+  "src": "Ch. 58",
+  "verified": true,
+  "id": "baratie-061"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "When Sanji opens Zeff's bag to steal food, what does he find inside?",
+  "a": "treasure",
+  "accept": [
+   "only treasure"
+  ],
+  "src": "Ch. 58",
+  "verified": true,
+  "id": "baratie-062"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Zeff tells Sanji that if they are rescued, he will give up piracy and do what?",
+  "a": "open a restaurant",
+  "accept": [
+   "start a restaurant",
+   "a restaurant",
+   "restaurant"
+  ],
+  "src": "Ch. 58",
+  "verified": true,
+  "id": "baratie-063"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "What is the name of Zoro's first attack on Mihawk, which fails?",
+  "a": "Oni Giri",
+  "accept": [
+   "Onigiri"
+  ],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-064"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "On which day of being stranded had Sanji's food shrunk to one moldy piece of bread?",
+  "a": "25",
+  "accept": [
+   "day 25",
+   "twenty-five",
+   "twenty five"
+  ],
+  "src": "Ch. 58",
+  "verified": true,
+  "id": "baratie-066"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "On roughly which day did Sanji, weak and hopeless, decide to steal Zeff's food?",
+  "a": "70",
+  "accept": [
+   "day 70",
+   "seventy"
+  ],
+  "src": "Ch. 58",
+  "verified": true,
+  "id": "baratie-067"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "What last attack does Zoro use against Mihawk after being stabbed in the chest?",
+  "a": "Sanzen Sekai",
+  "accept": [
+   "Santoryu Ogi Sanzen Sekai"
+  ],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-068"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "When Sanji is swept overboard in the storm, what part of a ship does Zeff kick loose so Sanji has something to hold onto?",
+  "a": "mast",
+  "accept": [
+   "a mast",
+   "the mast"
+  ],
+  "src": "Ch. 57",
+  "verified": true,
+  "id": "baratie-071"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "What was the name of the cruise ship where Sanji worked as an apprentice cook?",
+  "a": "Orbit",
+  "accept": [
+   "the Orbit"
+  ],
+  "src": "Ch. 56",
+  "verified": true,
+  "id": "baratie-072"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Mihawk calls which of the four seas the weakest?",
+  "a": "East Blue",
+  "accept": [
+   "the East Blue"
+  ],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-073"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Zoro recalls a promise to which late childhood friend as he fights Mihawk?",
+  "a": "Kuina",
+  "accept": [],
+  "src": "Ch. 51",
+  "verified": true,
+  "id": "baratie-074"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Luffy wakes up after the fight and asks for a certain item that is already in his own hand. What is it?",
+  "a": "Straw hat",
+  "accept": [
+   "hat"
+  ],
+  "src": "Ch. 67",
+  "verified": true,
+  "id": "baratie-075"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "What is the name of the legendary sea Sanji dreams of finding?",
+  "a": "All Blue",
+  "accept": [],
+  "src": "Ch. 67",
+  "verified": true,
+  "id": "baratie-076"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "What job does Luffy want Sanji to do on his crew?",
+  "a": "Cook",
+  "accept": [
+   "chef"
+  ],
+  "src": "Ch. 67",
+  "verified": true,
+  "id": "baratie-077"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Sanji made a dish that the whole restaurant loudly called terrible, but Luffy said it was delicious. What dish was it?",
+  "a": "Soup",
+  "accept": [],
+  "src": "Ch. 67",
+  "verified": true,
+  "id": "baratie-078"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "After Krieg's iron net leaves Luffy falling toward the sea, what can Luffy not do in water because of his Devil Fruit?",
+  "a": "Swim",
+  "accept": [
+   "swimming"
+  ],
+  "src": "Ch. 66",
+  "verified": true,
+  "id": "baratie-079"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "What is the name of the poison gas bomb that Don Krieg fires at the Baratie?",
+  "a": "MH5",
+  "accept": [],
+  "src": "Ch. 62",
+  "verified": true,
+  "id": "baratie-080"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Which Gomu Gomu technique finally shattered Krieg's armor?",
+  "a": "Gomu Gomu no Bazooka",
+  "accept": [
+   "Bazooka"
+  ],
+  "src": "Ch. 65",
+  "verified": true,
+  "id": "baratie-081"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Before firing his bomb, Krieg orders his demoted commander to throw away what protective item?",
+  "a": "Gas mask",
+  "accept": [],
+  "src": "Ch. 62",
+  "verified": true,
+  "id": "baratie-082"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "Gin leaves a message for Luffy: they will meet again in which dangerous sea?",
+  "a": "Grand Line",
+  "accept": [],
+  "src": "Ch. 67",
+  "verified": true,
+  "id": "baratie-083"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Luffy tries to bounce back Krieg's first shell, but it bursts open and hurts him. What was actually inside?",
+  "a": "Shuriken",
+  "accept": [
+   "spiked shuriken",
+   "shuriken bomb"
+  ],
+  "src": "Ch. 60",
+  "verified": true,
+  "id": "baratie-084"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "What is the nickname of Gin, the Krieg Pirates fighter who is cool and merciless in battle?",
+  "a": "Man-Demon",
+  "accept": [
+   "Demon",
+   "Demon Man",
+   "Gin the Demon"
+  ],
+  "src": "Ch. 61",
+  "verified": true,
+  "id": "baratie-085"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Gin cannot finish Sanji because Sanji once gave him what while he was starving?",
+  "a": "Food",
+  "accept": [
+   "a meal",
+   "meal"
+  ],
+  "src": "Ch. 61",
+  "verified": true,
+  "id": "baratie-086"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "How did the Baratie's staff escape Krieg's poison gas?",
+  "a": "Underwater",
+  "accept": [
+   "dove underwater",
+   "dived underwater"
+  ],
+  "src": "Ch. 62",
+  "verified": true,
+  "id": "baratie-087"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Which wounded bounty hunter, a friend of Zoro, staggers into the Baratie saying he found the missing navigator?",
+  "a": "Yosaku",
+  "accept": [],
+  "src": "Ch. 68",
+  "verified": true,
+  "id": "baratie-088"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Which two restaurant staff members attack Sanji one last time as he leaves?",
+  "a": "Patty and Carne",
+  "accept": [
+   "Patty & Carne",
+   "Carne and Patty"
+  ],
+  "src": "Ch. 68",
+  "verified": true,
+  "id": "baratie-090"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "What did Krieg fire to trap Luffy in midair above the sea?",
+  "a": "Iron net",
+  "accept": [],
+  "src": "Ch. 66",
+  "verified": true,
+  "id": "baratie-091"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "What is the name of the ultimate weapon Krieg forms by joining his shoulder plates?",
+  "a": "Great Battle Spear",
+  "accept": [
+   "Battle Spear",
+   "Mighty Battle Spear"
+  ],
+  "src": "Ch. 64",
+  "verified": true,
+  "id": "baratie-093"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "About how heavy is Krieg's ultimate weapon made from his shoulder plates?",
+  "a": "One ton",
+  "accept": [
+   "1 ton",
+   "a ton"
+  ],
+  "src": "Ch. 64",
+  "verified": true,
+  "id": "baratie-094"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Luffy's rapid-fire barrage is swallowed by Krieg's armor without breaking it. Which Gomu Gomu technique is this?",
+  "a": "Gomu Gomu no Gatling",
+  "accept": [
+   "Gatling"
+  ],
+  "src": "Ch. 65",
+  "verified": true,
+  "id": "baratie-095"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "What big wooden object does Luffy grab and throw at Krieg, who burns it apart?",
+  "a": "Mast",
+  "accept": [],
+  "src": "Ch. 65",
+  "verified": true,
+  "id": "baratie-096"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Luffy's punch knocks Krieg down for the first time. Where does it land?",
+  "a": "Jaw",
+  "accept": [
+   "his jaw"
+  ],
+  "src": "Ch. 63",
+  "verified": true,
+  "id": "baratie-097"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "What built-in weapon on Krieg's shoulder guard does he fire at Luffy at close range?",
+  "a": "Cannon",
+  "accept": [
+   "shoulder cannon"
+  ],
+  "src": "Ch. 63",
+  "verified": true,
+  "id": "baratie-099"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "How many times did Luffy hit the same point on Krieg's ultimate weapon before its tip broke?",
+  "a": "Five",
+  "accept": [
+   "5"
+  ],
+  "src": "Ch. 64",
+  "verified": true,
+  "id": "baratie-100"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "What is the name of the finishing technique in which Luffy grabs Krieg's face with his feet and slams him into the Baratie?",
+  "a": "Gomu Gomu no Tsuchi",
+  "accept": [
+   "Tsuchi",
+   "Gomu Gomu no Ozuchi",
+   "Ozuchi"
+  ],
+  "src": "Ch. 66",
+  "verified": true,
+  "id": "baratie-102"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Which Krieg crewman had Sanji already fought and been hurt by before facing Gin?",
+  "a": "Pearl",
+  "accept": [],
+  "src": "Ch. 61",
+  "verified": true,
+  "id": "baratie-103"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Zeff says Luffy has a strength Krieg lacks: he has no fear of what?",
+  "a": "Death",
+  "accept": [
+   "dying"
+  ],
+  "src": "Ch. 65",
+  "verified": true,
+  "id": "baratie-104"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "What spiked garment does Krieg raise as a shield against Luffy's charge?",
+  "a": "Porcupine cape",
+  "accept": [
+   "porcupine"
+  ],
+  "src": "Ch. 63",
+  "verified": true,
+  "id": "baratie-105"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Which sea creature badly wounded the bounty hunter who brought news about the navigator?",
+  "a": "Panda shark",
+  "accept": [
+   "pandashark"
+  ],
+  "src": "Ch. 68",
+  "verified": true,
+  "id": "baratie-106"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Where does Gin punch Krieg to knock him out for good?",
+  "a": "Stomach",
+  "accept": [
+   "belly"
+  ],
+  "src": "Ch. 66",
+  "verified": true,
+  "id": "baratie-109"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "Luffy and Sanji arrive for lunch and find no free chairs. Where do they sit?",
+  "a": "Floor",
+  "accept": [
+   "on the floor"
+  ],
+  "src": "Ch. 67",
+  "verified": true,
+  "id": "baratie-110"
+ }
+]
