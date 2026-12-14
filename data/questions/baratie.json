@@ -1142,5 +1142,130 @@
   "src": "Ch. 67",
   "verified": true,
   "id": "baratie-110"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 1,
+  "q": "At the Baratie, Nami flatters the cook so that her meal costs her what?",
+  "a": "Nothing",
+  "accept": [
+   "Free",
+   "For free",
+   "It is free",
+   "Zero"
+  ],
+  "src": "Ch. 46",
+  "verified": true,
+  "id": "baratie-111"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "When Luffy lands on the armored man's head, which part of the armored man bleeds for the first time in his life?",
+  "a": "Nose",
+  "accept": [
+   "His nose"
+  ],
+  "src": "Ch. 54",
+  "verified": true,
+  "id": "baratie-114"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "As Nami pushes the two bounty hunters overboard, she says she makes no exceptions because she is what?",
+  "a": "Thief",
+  "accept": [
+   "A thief",
+   "Pirate thief",
+   "A pirate thief"
+  ],
+  "src": "Ch. 50",
+  "verified": true,
+  "id": "baratie-115"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "Krieg wants the floating restaurant as his ship for the deadly sea because nobody would ever take it for which kind of vessel?",
+  "a": "Pirate ship",
+  "accept": [
+   "A pirate ship",
+   "Pirate vessel"
+  ],
+  "src": "Ch. 53",
+  "verified": true,
+  "id": "baratie-116"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 2,
+  "q": "When the old chef's crew raids the cruise ship, what does young Sanji fight them with?",
+  "a": "Knives",
+  "accept": [
+   "Kitchen knives",
+   "Cooking knives",
+   "Knife",
+   "A knife"
+  ],
+  "src": "Ch. 57",
+  "verified": true,
+  "id": "baratie-117"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Gin cannot talk Sanji out of defending the restaurant, so he says he will kill Sanji himself, as a show of what?",
+  "a": "Respect",
+  "accept": [
+   "Honor",
+   "Honour",
+   "Honor and respect",
+   "Respect"
+  ],
+  "src": "Ch. 60",
+  "verified": true,
+  "id": "baratie-118"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "Krieg says the old chef's kicks could pulverize what kind of rock, the deepest solid layer under the ground?",
+  "a": "Bedrock",
+  "accept": [
+   "bed rock",
+   "the bedrock"
+  ],
+  "src": "Ch. 48",
+  "verified": true,
+  "id": "baratie-119"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 3,
+  "q": "After Krieg's poison gas bomb is fired, about how many minutes pass before the gas clears?",
+  "a": "Five",
+  "accept": [
+   "5",
+   "Five minutes",
+   "5 minutes"
+  ],
+  "src": "Ch. 62",
+  "verified": true,
+  "id": "baratie-121"
+ },
+ {
+  "arc": "baratie",
+  "lvl": 4,
+  "q": "How many of the Marine lieutenant's men failed to stop the starving prisoner from escaping?",
+  "a": "Seven",
+  "accept": [
+   "7",
+   "Seven men",
+   "7 men"
+  ],
+  "src": "Ch. 44",
+  "verified": true,
+  "id": "baratie-122"
  }
 ]
