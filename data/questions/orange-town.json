@@ -1,0 +1,475 @@
+[
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What is the name of the clown pirate captain who terrorizes Orange Town?",
+  "a": "Buggy",
+  "accept": [
+   "Buggy the Clown"
+  ],
+  "src": "Ch. 9",
+  "verified": true,
+  "id": "orange-town-001"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "Which girl, who steals only from pirates, does Luffy meet in Orange Town?",
+  "a": "Nami",
+  "accept": [],
+  "src": "Ch. 8",
+  "verified": true,
+  "id": "orange-town-002"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What is the name of Buggy's Devil Fruit that lets him split his body into pieces?",
+  "a": "Bara Bara no Mi",
+  "accept": [],
+  "src": "Ch. 11",
+  "verified": true,
+  "id": "orange-town-003"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What is the name of the lion that belongs to Mohji?",
+  "a": "Richie",
+  "accept": [],
+  "src": "Ch. 12",
+  "verified": true,
+  "id": "orange-town-004"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What is the name of the loyal dog who guards a pet shop in Orange Town?",
+  "a": "Chouchou",
+  "accept": [],
+  "src": "Ch. 12",
+  "verified": true,
+  "id": "orange-town-005"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What is the name of the mayor of Orange Town?",
+  "a": "Boodle",
+  "accept": [],
+  "src": "Ch. 12",
+  "verified": true,
+  "id": "orange-town-006"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What vehicle does the acrobat Cabaji ride when he fights?",
+  "a": "unicycle",
+  "accept": [
+   "a unicycle"
+  ],
+  "src": "Ch. 16",
+  "verified": true,
+  "id": "orange-town-007"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "Which part of Buggy's face is he extremely sensitive about?",
+  "a": "nose",
+  "accept": [
+   "his nose",
+   "big nose",
+   "red nose"
+  ],
+  "src": "Ch. 9",
+  "verified": true,
+  "id": "orange-town-008"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What does Luffy use to bounce Buggy's cannonball back at the pirates?",
+  "a": "Gomu Gomu no Fusen",
+  "accept": [
+   "Gomu Gomu no Balloon",
+   "Balloon",
+   "Fusen"
+  ],
+  "src": "Ch. 15",
+  "verified": true,
+  "id": "orange-town-009"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "Which crew member of Buggy rides a lion and is a beast tamer?",
+  "a": "Mohji",
+  "accept": [],
+  "src": "Ch. 12",
+  "verified": true,
+  "id": "orange-town-011"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "Which pirate gave Luffy his straw hat, the same pirate Buggy once sailed with?",
+  "a": "Shanks",
+  "accept": [],
+  "src": "Ch. 18",
+  "verified": true,
+  "id": "orange-town-012"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 1,
+  "q": "What job does Luffy want Nami to do on his crew?",
+  "a": "navigator",
+  "accept": [
+   "a navigator"
+  ],
+  "src": "Ch. 9",
+  "verified": true,
+  "id": "orange-town-013"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What is the name of Buggy's cannonball-like weapon that he fires to destroy buildings?",
+  "a": "Buggy Ball",
+  "accept": [
+   "Buggy Balls"
+  ],
+  "src": "Ch. 10",
+  "verified": true,
+  "id": "orange-town-015"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What does Nami use as her weapon when she knocks away a pirate in the tavern?",
+  "a": "staff",
+  "accept": [
+   "a staff",
+   "her staff"
+  ],
+  "src": "Ch. 10",
+  "verified": true,
+  "id": "orange-town-016"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What did Luffy bite onto to stop Buggy's flying hand from attacking?",
+  "a": "knife",
+  "accept": [
+   "the knife",
+   "blade",
+   "a knife",
+   "the blade"
+  ],
+  "src": "Ch. 11",
+  "verified": true,
+  "id": "orange-town-017"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What did Chouchou do with the key to Luffy's cage?",
+  "a": "He swallowed it",
+  "accept": [
+   "swallowed it",
+   "ate it",
+   "he ate it"
+  ],
+  "src": "Ch. 12",
+  "verified": true,
+  "id": "orange-town-018"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What did Luffy give Chouchou after the pet shop burned down?",
+  "a": "A sack of pet food",
+  "accept": [
+   "pet food",
+   "food",
+   "dog food",
+   "sack of food",
+   "a bag of food"
+  ],
+  "src": "Ch. 13",
+  "verified": true,
+  "id": "orange-town-019"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What did Luffy give to the town at the end of the arc without telling Nami?",
+  "a": "His bag of treasure",
+  "accept": [
+   "treasure",
+   "a bag of treasure",
+   "his treasure",
+   "a sack of treasure"
+  ],
+  "src": "Ch. 21",
+  "verified": true,
+  "id": "orange-town-020"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What does Nami steal from Buggy that Luffy also wants?",
+  "a": "Grand Line map",
+  "accept": [
+   "map",
+   "Grand Line chart",
+   "chart"
+  ],
+  "src": "Ch. 8",
+  "verified": true,
+  "id": "orange-town-021"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What does Nami light to blast the Buggy Pirates and help the group escape the tavern?",
+  "a": "cannon",
+  "accept": [
+   "a cannon",
+   "the cannon"
+  ],
+  "src": "Ch. 11",
+  "verified": true,
+  "id": "orange-town-022"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 2,
+  "q": "What attack does Luffy use at the end to send Buggy flying away?",
+  "a": "Gomu Gomu no Bazooka",
+  "accept": [
+   "Bazooka",
+   "Gum Gum Bazooka"
+  ],
+  "src": "Ch. 20",
+  "verified": true,
+  "id": "orange-town-023"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What is the name of Zoro's finishing move against Cabaji?",
+  "a": "Oni Giri",
+  "accept": [
+   "Onigiri",
+   "Demon Cut"
+  ],
+  "src": "Ch. 17",
+  "verified": true,
+  "id": "orange-town-025"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "Why does Cabaji use the unconscious Richie as a shield?",
+  "a": "To keep his clothes clean",
+  "accept": [
+   "keep his clothes clean",
+   "protect his clothes",
+   "avoid getting dirty",
+   "to not get dirty",
+   "stay clean"
+  ],
+  "src": "Ch. 16",
+  "verified": true,
+  "id": "orange-town-026"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "How does Nami put out the burning fuse when she refuses to fire the cannon at Luffy?",
+  "a": "With her bare hands",
+  "accept": [
+   "bare hands",
+   "her hands",
+   "with her hands"
+  ],
+  "src": "Ch. 10",
+  "verified": true,
+  "id": "orange-town-027"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What does Nami want to buy with 100 million berries?",
+  "a": "A village",
+  "accept": [
+   "a village",
+   "her village"
+  ],
+  "src": "Ch. 9",
+  "verified": true,
+  "id": "orange-town-028"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What part of Buggy's body cannot fly off the ground, which Luffy exploits by kicking him?",
+  "a": "His feet",
+  "accept": [
+   "feet",
+   "legs",
+   "his legs",
+   "lower body",
+   "his lower body"
+  ],
+  "src": "Ch. 20",
+  "verified": true,
+  "id": "orange-town-030"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What kind of animal carries Luffy away at the start of the arc while he tries to eat it?",
+  "a": "bird",
+  "accept": [
+   "a bird"
+  ],
+  "src": "Ch. 8",
+  "verified": true,
+  "id": "orange-town-031"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What does Zoro vow to become when Cabaji mocks him?",
+  "a": "the world's greatest swordsman",
+  "accept": [
+   "greatest swordsman",
+   "worlds greatest swordsman",
+   "best swordsman in the world"
+  ],
+  "src": "Ch. 16",
+  "verified": true,
+  "id": "orange-town-032"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What does Zoro declare himself to be right before he passes out after beating Cabaji?",
+  "a": "a pirate",
+  "accept": [
+   "pirate"
+  ],
+  "src": "Ch. 17",
+  "verified": true,
+  "id": "orange-town-033"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What does Luffy do to Buggy's flying hand when it goes after Zoro during his duel?",
+  "a": "He stomps on it",
+  "accept": [
+   "stomped it",
+   "steps on it",
+   "stomps it",
+   "stomp",
+   "stamps on it"
+  ],
+  "src": "Ch. 17",
+  "verified": true,
+  "id": "orange-town-034"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 3,
+  "q": "What part of Zoro's body does Buggy's flying knife stab in the tavern?",
+  "a": "side",
+  "accept": [
+   "his side"
+  ],
+  "src": "Ch. 11",
+  "verified": true,
+  "id": "orange-town-035"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "According to Shanks, what is the minimum a Devil Fruit sells for in berries?",
+  "a": "100 million",
+  "accept": [
+   "100,000,000",
+   "one hundred million",
+   "100 million berries"
+  ],
+  "src": "Ch. 19",
+  "verified": true,
+  "id": "orange-town-037"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "What did Buggy dive into the sea after during the flashback, only to find he could no longer swim?",
+  "a": "A treasure map",
+  "accept": [
+   "map",
+   "the map",
+   "his map"
+  ],
+  "src": "Ch. 19",
+  "verified": true,
+  "id": "orange-town-038"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "Who saves Buggy from the sea in the flashback?",
+  "a": "Shanks",
+  "accept": [],
+  "src": "Ch. 19",
+  "verified": true,
+  "id": "orange-town-039"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "Which thing about Luffy first reminds Buggy of Shanks and makes him hesitate to fight?",
+  "a": "His straw hat",
+  "accept": [
+   "straw hat",
+   "the straw hat",
+   "hat"
+  ],
+  "src": "Ch. 17",
+  "verified": true,
+  "id": "orange-town-040"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "How many years ago did Chouchou's owner open the pet shop, according to Boodle?",
+  "a": "ten",
+  "accept": [
+   "10",
+   "10 years",
+   "ten years"
+  ],
+  "src": "Ch. 12",
+  "verified": true,
+  "id": "orange-town-041"
+ },
+ {
+  "arc": "orange-town",
+  "lvl": 4,
+  "q": "What was the name of Chouchou's owner?",
+  "a": "Hocker",
+  "accept": [],
+  "src": "Ch. 12",
+  "verified": true,
+  "id": "orange-town-043"
+ }
+]
