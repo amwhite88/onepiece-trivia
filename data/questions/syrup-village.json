@@ -1,0 +1,845 @@
+[
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "Who is the strange guardian of the island full of hybrid animals that Luffy finds?",
+  "a": "Gaimon",
+  "accept": [],
+  "src": "Ch. 22",
+  "verified": true,
+  "id": "syrup-village-001"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "Which long-nosed boy cries that pirates are coming as a prank, and later joins Luffy?",
+  "a": "Usopp",
+  "accept": [],
+  "src": "Ch. 23",
+  "verified": true,
+  "id": "syrup-village-002"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "What is the name of the rich, sick girl who lives in the mansion on the hill?",
+  "a": "Kaya",
+  "accept": [],
+  "src": "Ch. 23",
+  "verified": true,
+  "id": "syrup-village-003"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "Under what false name does the butler serve the rich girl?",
+  "a": "Klahadore",
+  "accept": [],
+  "src": "Ch. 24",
+  "verified": true,
+  "id": "syrup-village-004"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "Which hypnotist works together with the butler on his plan?",
+  "a": "Jango",
+  "accept": [],
+  "src": "Ch. 25",
+  "verified": true,
+  "id": "syrup-village-005"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "Which Devil Fruit lets Luffy bounce a bullet back at the shooter?",
+  "a": "Gomu Gomu no Mi",
+  "accept": [],
+  "src": "Ch. 22",
+  "verified": true,
+  "id": "syrup-village-006"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "What is the name of the pirate crew that attacks the village by ship?",
+  "a": "Black Cat Pirates",
+  "accept": [],
+  "src": "Ch. 26",
+  "verified": true,
+  "id": "syrup-village-007"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "Who sews Luffy's damaged straw hat back together?",
+  "a": "Nami",
+  "accept": [],
+  "src": "Ch. 22",
+  "verified": true,
+  "id": "syrup-village-008"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What is the butler's real name, from when he was a feared pirate captain?",
+  "a": "Kuro",
+  "accept": [
+   "Captain Kuro"
+  ],
+  "src": "Ch. 26",
+  "verified": true,
+  "id": "syrup-village-009"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What is the name of the father of the long-nosed boy, who left to live as a pirate?",
+  "a": "Yasopp",
+  "accept": [],
+  "src": "Ch. 25",
+  "verified": true,
+  "id": "syrup-village-010"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What is the name of the servant at the mansion whom the butler attacks?",
+  "a": "Merry",
+  "accept": [],
+  "src": "Ch. 28",
+  "verified": true,
+  "id": "syrup-village-011"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "For how many years had the island guardian been trapped on his island, unable to leave?",
+  "a": "20",
+  "accept": [
+   "twenty"
+  ],
+  "src": "Ch. 22",
+  "verified": true,
+  "id": "syrup-village-012"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "Which member of the boy's three-kid gang, named after an onion in Japanese, reports a pirate ship approaching?",
+  "a": "Tamanegi",
+  "accept": [],
+  "src": "Ch. 23",
+  "verified": true,
+  "id": "syrup-village-013"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What anniversary present did the rich girl order for her butler?",
+  "a": "Glasses",
+  "accept": [
+   "a pair of glasses",
+   "spectacles",
+   "eyeglasses"
+  ],
+  "src": "Ch. 27",
+  "verified": true,
+  "id": "syrup-village-014"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What slippery substance do the heroes spread on the slope as a trap, which then traps Zoro?",
+  "a": "Oil",
+  "accept": [
+   "grease",
+   "cooking oil"
+  ],
+  "src": "Ch. 28",
+  "verified": true,
+  "id": "syrup-village-015"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "Which weapon does the long-nosed boy use to knock back attacking pirates?",
+  "a": "slingshot",
+  "accept": [
+   "a slingshot"
+  ],
+  "src": "Ch. 28",
+  "verified": true,
+  "id": "syrup-village-016"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "For how many years had the butler worked for the sick girl?",
+  "a": "3",
+  "accept": [
+   "three"
+  ],
+  "src": "Ch. 25",
+  "verified": true,
+  "id": "syrup-village-017"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "After being hypnotized, Luffy tips forward and falls off what high place?",
+  "a": "cliff",
+  "accept": [
+   "a cliff"
+  ],
+  "src": "Ch. 26",
+  "verified": true,
+  "id": "syrup-village-018"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What object is the island guardian stuck inside, which usually holds valuables?",
+  "a": "chest",
+  "accept": [
+   "a chest",
+   "treasure chest"
+  ],
+  "src": "Ch. 22",
+  "verified": true,
+  "id": "syrup-village-019"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What is the name of the two cat-like brothers of the attacking crew who take on Zoro?",
+  "a": "Nyaban Brothers",
+  "accept": [
+   "Nyaban Brother",
+   "Nyaban"
+  ],
+  "src": "Ch. 30",
+  "verified": true,
+  "id": "syrup-village-020"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "In what unusual way does the strange hypnotist walk through town before revealing himself?",
+  "a": "backwards",
+  "accept": [
+   "backward",
+   "walking backwards"
+  ],
+  "src": "Ch. 25",
+  "verified": true,
+  "id": "syrup-village-022"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Which organization supposedly captured and executed the feared captain years ago?",
+  "a": "Marines",
+  "accept": [
+   "Marine",
+   "the Marines"
+  ],
+  "src": "Ch. 26",
+  "verified": true,
+  "id": "syrup-village-023"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What object does the hypnotist use to put people to sleep?",
+  "a": "ring",
+  "accept": [
+   "a ring"
+  ],
+  "src": "Ch. 29",
+  "verified": true,
+  "id": "syrup-village-024"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "After Luffy pokes a hole in the repaired hat, what does the thief jab into his forehead?",
+  "a": "needle",
+  "accept": [
+   "sewing needle",
+   "a needle"
+  ],
+  "src": "Ch. 22",
+  "verified": true,
+  "id": "syrup-village-025"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What part of the pirate ship does the enraged, hypnotized Luffy tear off?",
+  "a": "figurehead",
+  "accept": [
+   "the figurehead"
+  ],
+  "src": "Ch. 30",
+  "verified": true,
+  "id": "syrup-village-026"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "After learning about the assassination plot, Luffy is mainly worried about getting to what kind of shop?",
+  "a": "Butcher",
+  "accept": [
+   "butcher shop",
+   "butcher's shop",
+   "butchers",
+   "the butcher"
+  ],
+  "src": "Ch. 27",
+  "verified": true,
+  "id": "syrup-village-027"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Whose flag does the young gang member claim is flying on the ship approaching the island?",
+  "a": "Buggy Pirates",
+  "accept": [
+   "Buggy"
+  ],
+  "src": "Ch. 23",
+  "verified": true,
+  "id": "syrup-village-028"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Which of the boy's gang members is named after a green pepper in Japanese?",
+  "a": "Piiman",
+  "accept": [
+   "Pi-man"
+  ],
+  "src": "Ch. 23",
+  "verified": true,
+  "id": "syrup-village-029"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Besides the injured servant, why is nobody else at the mansion?",
+  "a": "vacation",
+  "accept": [
+   "on vacation",
+   "holiday"
+  ],
+  "src": "Ch. 31",
+  "verified": true,
+  "id": "syrup-village-030"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "What does the butler say that the sky object makes him wild when he looks at it at night?",
+  "a": "crescent moon",
+  "accept": [
+   "the crescent moon"
+  ],
+  "src": "Ch. 28",
+  "verified": true,
+  "id": "syrup-village-031"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "When the long-nosed boy asks the heroes for their skills, what skill does he claim for himself?",
+  "a": "hide",
+  "accept": [
+   "hiding"
+  ],
+  "src": "Ch. 28",
+  "verified": true,
+  "id": "syrup-village-032"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "In the boy's tall tale to the sick girl, what giant animal's droppings does he mistake for an island?",
+  "a": "goldfish",
+  "accept": [
+   "a goldfish",
+   "giant goldfish"
+  ],
+  "src": "Ch. 24",
+  "verified": true,
+  "id": "syrup-village-033"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "What spiked items do the boy and the orange-haired thief scatter to slow the attackers?",
+  "a": "caltrops",
+  "accept": [
+   "caltrop",
+   "makibishi"
+  ],
+  "src": "Ch. 29",
+  "verified": true,
+  "id": "syrup-village-034"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "Which of the boy's gang members is named after a carrot in Japanese?",
+  "a": "Ninjin",
+  "accept": [],
+  "src": "Ch. 23",
+  "verified": true,
+  "id": "syrup-village-035"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "When Usopp makes the plan and each defender names a skill, what skill does Zoro claim?",
+  "a": "Cutting",
+  "accept": [
+   "cut",
+   "cuts",
+   "slicing",
+   "slice",
+   "slash",
+   "slashing"
+  ],
+  "src": "Ch. 28",
+  "verified": true,
+  "id": "syrup-village-036"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "What word does the captain forbid his hypnotist partner from saying out loud?",
+  "a": "murder",
+  "accept": [],
+  "src": "Ch. 26",
+  "verified": true,
+  "id": "syrup-village-037"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "What ship do Kaya and her butler give to the Straw Hats?",
+  "a": "Going Merry",
+  "accept": [],
+  "src": "Ch. 41",
+  "verified": true,
+  "id": "syrup-village-040"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "Which Nyaban Brother stole two of Zoro's swords?",
+  "a": "Sham",
+  "accept": [],
+  "src": "Ch. 32",
+  "verified": true,
+  "id": "syrup-village-042"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What spinning disc weapon does Jango throw, cutting Nami's shoulder and landing in Luffy's head?",
+  "a": "Chakram",
+  "accept": [
+   "Chakram",
+   "Chakrams",
+   "disk",
+   "disc"
+  ],
+  "src": "Ch. 34",
+  "verified": true,
+  "id": "syrup-village-044"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What is the name of the bladed gloves Kuro uses to move silently?",
+  "a": "Cat Claws",
+  "accept": [
+   "Cat Claw"
+  ],
+  "src": "Ch. 33",
+  "verified": true,
+  "id": "syrup-village-045"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "Luffy breaks the blades on one of Kuro's weapons using what natural object?",
+  "a": "rock",
+  "accept": [
+   "stone"
+  ],
+  "src": "Ch. 37",
+  "verified": true,
+  "id": "syrup-village-046"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What does Kaya point at Kuro to demand he leave?",
+  "a": "gun",
+  "accept": [
+   "pistol"
+  ],
+  "src": "Ch. 34",
+  "verified": true,
+  "id": "syrup-village-047"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What does Kaya offer Kuro if he agrees to leave the village?",
+  "a": "her fortune",
+  "accept": [
+   "fortune",
+   "all her fortune",
+   "her money",
+   "her wealth",
+   "money"
+  ],
+  "src": "Ch. 34",
+  "verified": true,
+  "id": "syrup-village-048"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "For how many years had Kuro lived peacefully in the village as a butler before the attack?",
+  "a": "3",
+  "accept": [
+   "three"
+  ],
+  "src": "Ch. 34",
+  "verified": true,
+  "id": "syrup-village-049"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "How many minutes does Kuro first give his crew to kill the Straw Hats?",
+  "a": "5",
+  "accept": [
+   "five"
+  ],
+  "src": "Ch. 33",
+  "verified": true,
+  "id": "syrup-village-050"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Kuro says that in a true pirate crew, the members are what kind of chess pieces for the captain?",
+  "a": "pawns",
+  "accept": [
+   "pawn"
+  ],
+  "src": "Ch. 38",
+  "verified": true,
+  "id": "syrup-village-051"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What spice do the Usopp Pirates throw in Jango's eyes?",
+  "a": "pepper",
+  "accept": [],
+  "src": "Ch. 38",
+  "verified": true,
+  "id": "syrup-village-052"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "After the battle, Usopp asks Kaya and the boys to do what about the fight, to keep the village peaceful?",
+  "a": "keep it a secret",
+  "accept": [
+   "secret",
+   "keep it secret",
+   "keep a secret"
+  ],
+  "src": "Ch. 40",
+  "verified": true,
+  "id": "syrup-village-055"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "Usopp says nobody would believe the story because of what he is known as?",
+  "a": "liar",
+  "accept": [
+   "a liar"
+  ],
+  "src": "Ch. 40",
+  "verified": true,
+  "id": "syrup-village-056"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What does Kaya tell her servant she wants to become someday?",
+  "a": "doctor",
+  "accept": [
+   "a doctor"
+  ],
+  "src": "Ch. 41",
+  "verified": true,
+  "id": "syrup-village-057"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What is the name of Usopp's father, who left to become a pirate?",
+  "a": "Yasopp",
+  "accept": [],
+  "src": "Ch. 41",
+  "verified": true,
+  "id": "syrup-village-058"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What false warning did Usopp keep shouting through the village after his mother died?",
+  "a": "The pirates are coming",
+  "accept": [
+   "Pirates are coming",
+   "pirates are coming!"
+  ],
+  "src": "Ch. 41",
+  "verified": true,
+  "id": "syrup-village-059"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "Nami remarks that the new ship is what type of sailing vessel?",
+  "a": "caravel",
+  "accept": [],
+  "src": "Ch. 41",
+  "verified": true,
+  "id": "syrup-village-060"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "After wrapping his stretched limbs around Kuro, how does Luffy finish him off?",
+  "a": "headbutt",
+  "accept": [
+   "head butt"
+  ],
+  "src": "Ch. 39",
+  "verified": true,
+  "id": "syrup-village-061"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Luffy says he can never lose to a pirate who turns his back on what?",
+  "a": "the sea",
+  "accept": [
+   "sea",
+   "the sea"
+  ],
+  "src": "Ch. 40",
+  "verified": true,
+  "id": "syrup-village-062"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "Luffy says Kuro should not have been a pirate if he did not want what that comes with it?",
+  "a": "fame",
+  "accept": [
+   "being famous",
+   "famous"
+  ],
+  "src": "Ch. 37",
+  "verified": true,
+  "id": "syrup-village-063"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 2,
+  "q": "What item does Zoro tie around his arm while walking through the forest?",
+  "a": "bandana",
+  "accept": [
+   "bandanna"
+  ],
+  "src": "Ch. 40",
+  "verified": true,
+  "id": "syrup-village-065"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "What title does Luffy declare he is going to earn, to Kuro's face?",
+  "a": "Pirate King",
+  "accept": [],
+  "src": "Ch. 37",
+  "verified": true,
+  "id": "syrup-village-066"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "What weapon does Usopp fire to hit Jango at the end of his fight?",
+  "a": "slingshot",
+  "accept": [
+   "sling shot",
+   "kabuto"
+  ],
+  "src": "Ch. 39",
+  "verified": true,
+  "id": "syrup-village-067"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "What does Zoro cut in the forest so Usopp has a clear shot?",
+  "a": "branches",
+  "accept": [
+   "tree branches",
+   "branch"
+  ],
+  "src": "Ch. 39",
+  "verified": true,
+  "id": "syrup-village-068"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Jango wants Kaya to sign what legal document so that all her property passes to her butler?",
+  "a": "will",
+  "accept": [
+   "her will",
+   "last will",
+   "a will",
+   "last will and testament",
+   "testament"
+  ],
+  "src": "Ch. 39",
+  "verified": true,
+  "id": "syrup-village-069"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Kaya resists Jango's hypnosis by keeping her eyes in what state?",
+  "a": "closed",
+  "accept": [
+   "shut",
+   "closed",
+   "kept shut",
+   "keep them closed",
+   "keep them shut",
+   "eyes closed"
+  ],
+  "src": "Ch. 38",
+  "verified": true,
+  "id": "syrup-village-070"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "To fool Jango in the forest, what do the Usopp Pirates pretend to be?",
+  "a": "asleep",
+  "accept": [
+   "hypnotized",
+   "sleeping"
+  ],
+  "src": "Ch. 38",
+  "verified": true,
+  "id": "syrup-village-071"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 1,
+  "q": "What is the name of the village where Kaya lives and Usopp grew up?",
+  "a": "Syrup Village",
+  "accept": [
+   "Syrup"
+  ],
+  "src": "Ch. 34",
+  "verified": true,
+  "id": "syrup-village-072"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "Which digging tool do the Usopp Pirates ram into Jango's backside?",
+  "a": "shovel",
+  "accept": [
+   "a shovel"
+  ],
+  "src": "Ch. 39",
+  "verified": true,
+  "id": "syrup-village-073"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "How many times that week had a Marine ship been spotted when Kuro decided to quit piracy?",
+  "a": "3",
+  "accept": [
+   "three",
+   "third"
+  ],
+  "src": "Ch. 37",
+  "verified": true,
+  "id": "syrup-village-074"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Before disbanding, Usopp asks the three boys to chase what?",
+  "a": "their dreams",
+  "accept": [
+   "dreams",
+   "dream"
+  ],
+  "src": "Ch. 40",
+  "verified": true,
+  "id": "syrup-village-075"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 3,
+  "q": "Where are Luffy, Zoro and Nami eating when Kaya comes looking for them?",
+  "a": "restaurant",
+  "accept": [
+   "a restaurant",
+   "local restaurant"
+  ],
+  "src": "Ch. 41",
+  "verified": true,
+  "id": "syrup-village-076"
+ },
+ {
+  "arc": "syrup-village",
+  "lvl": 4,
+  "q": "To reach the Marine ship alone, Kuro tells his crew to lower what?",
+  "a": "small boat",
+  "accept": [
+   "boat",
+   "a small boat",
+   "a boat",
+   "rowboat",
+   "row boat",
+   "dinghy",
+   "lifeboat",
+   "the boat"
+  ],
+  "src": "Ch. 37",
+  "verified": true,
+  "id": "syrup-village-077"
+ }
+]
