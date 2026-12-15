@@ -1,0 +1,1093 @@
+[
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which woman knocks Usopp out in Cocoyasi Village and turns out to be Nami's adoptive sister?",
+  "a": "Nojiko",
+  "accept": [],
+  "src": "Ch. 70",
+  "verified": true,
+  "id": "arlong-park-001"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "What is the name of the giant beast from the Grand Line that is tamed after Luffy's crew feed it, and then tows their boat?",
+  "a": "Momoo",
+  "accept": [],
+  "src": "Ch. 73",
+  "verified": true,
+  "id": "arlong-park-002"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which former Marine adopted two orphan girls, Nami and her sister, and raised them on a farm?",
+  "a": "Bell-mere",
+  "accept": [
+   "Bellemere"
+  ],
+  "src": "Ch. 77",
+  "verified": true,
+  "id": "arlong-park-003"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "What job does Nami do for the fish-man pirates, drawing their maps?",
+  "a": "Cartographer",
+  "accept": [
+   "Mapmaker",
+   "Map maker"
+  ],
+  "src": "Ch. 71",
+  "verified": true,
+  "id": "arlong-park-004"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which blond cook kicks the beast and knocks it out after it tries to bite him?",
+  "a": "Sanji",
+  "accept": [],
+  "src": "Ch. 73",
+  "verified": true,
+  "id": "arlong-park-005"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Usopp and a bounty hunter tie up which swordsman so he will not charge recklessly at the fish-men's base?",
+  "a": "Zoro",
+  "accept": [
+   "Roronoa Zoro"
+  ],
+  "src": "Ch. 70",
+  "verified": true,
+  "id": "arlong-park-006"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "The fish-men's captain forbids the villagers from owning what kind of item, because he says it leads to violence and rebellion?",
+  "a": "Weapons",
+  "accept": [
+   "Weapon"
+  ],
+  "src": "Ch. 71",
+  "verified": true,
+  "id": "arlong-park-007"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which bounty hunter hides in the bushes, sees Nami's fake killing, and then tells the Straw Hats that she killed Usopp?",
+  "a": "Johnny",
+  "accept": [],
+  "src": "Ch. 74",
+  "verified": true,
+  "id": "arlong-park-009"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Yosaku says one fish-man member of the Seven Warlords was once tied to Arlong's crew. Which Warlord?",
+  "a": "Jinbe",
+  "accept": [
+   "Jimbei"
+  ],
+  "src": "Ch. 69",
+  "verified": true,
+  "id": "arlong-park-010"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Yosaku names a swordsman as one of the Seven Warlords, alongside the fish-man. Who?",
+  "a": "Dracule Mihawk",
+  "accept": [
+   "Mihawk"
+  ],
+  "src": "Ch. 69",
+  "verified": true,
+  "id": "arlong-park-011"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Which corrupt Marine captain makes a corrupt deal with the fish-men and wants to leave the port quickly?",
+  "a": "Nezumi",
+  "accept": [],
+  "src": "Ch. 69",
+  "verified": true,
+  "id": "arlong-park-012"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Which fish-man cooks a meal for the beast and gives a lost swordsman a ride to the village, thinking he is a guest?",
+  "a": "Hatchan",
+  "accept": [],
+  "src": "Ch. 73",
+  "verified": true,
+  "id": "arlong-park-013"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "A boy named Chabo, whose father was killed by the fish-men, comes from which village?",
+  "a": "Gosa Village",
+  "accept": [
+   "Gosa"
+  ],
+  "src": "Ch. 70",
+  "verified": true,
+  "id": "arlong-park-014"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "What happens to a whole village if even one person fails to pay the monthly payment to the fish-men?",
+  "a": "It is destroyed",
+  "accept": [
+   "Destroyed",
+   "The village is destroyed"
+  ],
+  "src": "Ch. 71",
+  "verified": true,
+  "id": "arlong-park-015"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "When Nami says Luffy is only a nuisance and tells the crew to leave, what does Luffy do on the spot to show he does not care?",
+  "a": "Falls asleep",
+  "accept": [
+   "Fall asleep",
+   "Sleeps",
+   "Goes to sleep",
+   "Takes a nap"
+  ],
+  "src": "Ch. 76",
+  "verified": true,
+  "id": "arlong-park-017"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "As a 10-year-old, what does Nami try to steal because she cannot afford it and needs it for her dream of mapping the world?",
+  "a": "A navigation book",
+  "accept": [
+   "Navigation book",
+   "Navigation guide",
+   "A navigation guide"
+  ],
+  "src": "Ch. 77",
+  "verified": true,
+  "id": "arlong-park-018"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Why does the beast attack the Straw Hats' group, according to Yosaku's guess?",
+  "a": "It is hungry",
+  "accept": [
+   "Hungry",
+   "Hunger"
+  ],
+  "src": "Ch. 73",
+  "verified": true,
+  "id": "arlong-park-019"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "To prove she is not lying about Usopp, Nami stabs which part of her own body instead of him?",
+  "a": "Her hand",
+  "accept": [
+   "Hand"
+  ],
+  "src": "Ch. 76",
+  "verified": true,
+  "id": "arlong-park-020"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "For how many years has the fish-man crew terrorized Cocoyasi Village at this point in the story?",
+  "a": "Eight",
+  "accept": [
+   "8",
+   "8 years",
+   "Eight years"
+  ],
+  "src": "Ch. 72",
+  "verified": true,
+  "id": "arlong-park-021"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "The fish-man captain stops a Marine cannonball by crushing it with which part of his body?",
+  "a": "His mouth",
+  "accept": [
+   "Mouth",
+   "Jaws",
+   "Jaw",
+   "Teeth"
+  ],
+  "src": "Ch. 75",
+  "verified": true,
+  "id": "arlong-park-023"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "The fish-men sink the Marine ship by pushing it onto what, creating a huge whirlpool?",
+  "a": "A reef",
+  "accept": [
+   "Reef"
+  ],
+  "src": "Ch. 75",
+  "verified": true,
+  "id": "arlong-park-024"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "The fish-men stop their captain from flattening the village in his rage, because the village gives them what?",
+  "a": "Money",
+  "accept": [
+   "Income",
+   "Tribute"
+  ],
+  "src": "Ch. 72",
+  "verified": true,
+  "id": "arlong-park-025"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "The swordsman jumps into the pool at the fish-men's base to provoke Nami. What does she save him from?",
+  "a": "Drowning",
+  "accept": [
+   "Drown",
+   "Drowned"
+  ],
+  "src": "Ch. 71",
+  "verified": true,
+  "id": "arlong-park-026"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Whose public execution, planned as a warning to the village, does Usopp interrupt with a slingshot shot?",
+  "a": "Genzo",
+  "accept": [],
+  "src": "Ch. 72",
+  "verified": true,
+  "id": "arlong-park-027"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Instead of seeking revenge for his father, Chabo decides to go home to whom?",
+  "a": "His mother",
+  "accept": [
+   "Mother",
+   "Mom"
+  ],
+  "src": "Ch. 70",
+  "verified": true,
+  "id": "arlong-park-028"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "In total, how many berries must Nami pay the fish-man captain to buy back the village, according to their deal?",
+  "a": "100,000,000",
+  "accept": [
+   "100000000",
+   "100 million"
+  ],
+  "src": "Ch. 72",
+  "verified": true,
+  "id": "arlong-park-029"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "How many more berries does Nami say she still needs to complete the village's purchase price?",
+  "a": "7,000,000",
+  "accept": [
+   "7000000",
+   "7 million",
+   "Seven million"
+  ],
+  "src": "Ch. 72",
+  "verified": true,
+  "id": "arlong-park-030"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "What was Arlong's bounty in berries in the flashback shown in the first chapter of the arc?",
+  "a": "20,000,000",
+  "accept": [
+   "20000000",
+   "20 million",
+   "Twenty million"
+  ],
+  "src": "Ch. 69",
+  "verified": true,
+  "id": "arlong-park-033"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "The Marine ship that tries to save the islanders belongs to which numbered branch?",
+  "a": "77th Branch",
+  "accept": [
+   "77",
+   "77th",
+   "Branch 77"
+  ],
+  "src": "Ch. 75",
+  "verified": true,
+  "id": "arlong-park-034"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Which fish-man officer tears off the Marine ship's rudder?",
+  "a": "Kuroobi",
+  "accept": [],
+  "src": "Ch. 75",
+  "verified": true,
+  "id": "arlong-park-035"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Which fish-man officer leaps onto the Marine ship's deck and attacks the whole crew?",
+  "a": "Chew",
+  "accept": [],
+  "src": "Ch. 75",
+  "verified": true,
+  "id": "arlong-park-036"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "In the flashback, Nami lashes out at her family after being given what kind of item that once belonged to her sister?",
+  "a": "A dress",
+  "accept": [
+   "Dress",
+   "Old dress",
+   "Hand-me-down dress"
+  ],
+  "src": "Ch. 77",
+  "verified": true,
+  "id": "arlong-park-037"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which adoptive mother of Nami and her sister is shot by Arlong to warn the other villagers?",
+  "a": "Bell-mère",
+  "accept": [
+   "Belle-Mère",
+   "Bellemere",
+   "Belle Mere"
+  ],
+  "src": "Ch. 78",
+  "verified": true,
+  "id": "arlong-park-039"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which sister of Nami tells the Straw Hats why Nami joined the fish-men, and hits Sanji on the head for his remarks?",
+  "a": "Nojiko",
+  "accept": [],
+  "src": "Ch. 80",
+  "verified": true,
+  "id": "arlong-park-040"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which villager with a pinwheel on his hat first tells Nami and her sister to run and hide from the fish-men?",
+  "a": "Genzo",
+  "accept": [],
+  "src": "Ch. 78",
+  "verified": true,
+  "id": "arlong-park-041"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Arlong kidnaps Nami after learning she has a talent for drawing what?",
+  "a": "Maps",
+  "accept": [
+   "Map",
+   "Sea charts",
+   "Charts",
+   "Sea chart"
+  ],
+  "src": "Ch. 79",
+  "verified": true,
+  "id": "arlong-park-042"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "After Nami begs for help, what does Luffy place on her head?",
+  "a": "His straw hat",
+  "accept": [
+   "Hat",
+   "Straw hat on her head"
+  ],
+  "src": "Ch. 81",
+  "verified": true,
+  "id": "arlong-park-043"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "In despair, Nami stabs herself on which part of her body, over the fish-men's mark tattooed there?",
+  "a": "Shoulder",
+  "accept": [
+   "Her shoulder"
+  ],
+  "src": "Ch. 81",
+  "verified": true,
+  "id": "arlong-park-045"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which corrupt Marine captain seizes Nami's savings at her house?",
+  "a": "Nezumi",
+  "accept": [
+   "Captain Nezumi"
+  ],
+  "src": "Ch. 80",
+  "verified": true,
+  "id": "arlong-park-046"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Because of his Devil Fruit, Luffy cannot do what after Arlong throws him into the water?",
+  "a": "Swim",
+  "accept": [
+   "Swimming",
+   "He can't swim"
+  ],
+  "src": "Ch. 83",
+  "verified": true,
+  "id": "arlong-park-047"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Which two bounty hunters are found beaten at the gate of Arlong Park, ashamed of having doubted Nami?",
+  "a": "Johnny and Yosaku",
+  "accept": [
+   "Yosaku and Johnny",
+   "Johnny & Yosaku",
+   "Johnny Yosaku"
+  ],
+  "src": "Ch. 81",
+  "verified": true,
+  "id": "arlong-park-048"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Which huge sea cow, already hurt from an earlier fight, charges at the Straw Hats because it fears the fish-man captain more?",
+  "a": "Momoo",
+  "accept": [],
+  "src": "Ch. 82",
+  "verified": true,
+  "id": "arlong-park-049"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "When Nami pulls out a weapon to stop the villagers from fighting, a village leader grabs it and cuts his hand. What weapon is it?",
+  "a": "Knife",
+  "accept": [
+   "knife",
+   "a knife",
+   "dagger",
+   "a dagger"
+  ],
+  "src": "Ch. 81",
+  "verified": true,
+  "id": "arlong-park-050"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Which octopus fish-man blinds Luffy with an ink spray and then fights Zoro?",
+  "a": "Hatchan",
+  "accept": [],
+  "src": "Ch. 83",
+  "verified": true,
+  "id": "arlong-park-051"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Which ray fish-man, who gave the pinwheel-hatted villager his scars, fights Sanji underwater?",
+  "a": "Kuroobi",
+  "accept": [
+   "kuroobi"
+  ],
+  "src": "Ch. 79",
+  "verified": true,
+  "id": "arlong-park-052"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Which fish-man chases Usopp out of Arlong Park after Usopp accidentally hits him?",
+  "a": "Chew",
+  "accept": [
+   "chu",
+   "Chuu"
+  ],
+  "src": "Ch. 83",
+  "verified": true,
+  "id": "arlong-park-053"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "What crew role does Luffy say the fish-man captain made cry, which is his reason for attacking?",
+  "a": "Navigator",
+  "accept": [
+   "Our navigator",
+   "His navigator"
+  ],
+  "src": "Ch. 82",
+  "verified": true,
+  "id": "arlong-park-055"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Zoro collapses in the fight because his old wounds have not healed. Which swordsman gave him those wounds?",
+  "a": "Mihawk",
+  "accept": [
+   "Dracule Mihawk",
+   "Hawk Eyes",
+   "Hawkeye"
+  ],
+  "src": "Ch. 84",
+  "verified": true,
+  "id": "arlong-park-056"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Which Sanji kick technique finishes off the ponytailed fish-man on dry land?",
+  "a": "Mouton Shot",
+  "accept": [
+   "Mouton"
+  ],
+  "src": "Ch. 86",
+  "verified": true,
+  "id": "arlong-park-057"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Underwater, Sanji bites which part of his fish-man opponent's body to cut off his breathing?",
+  "a": "Gills",
+  "accept": [
+   "Gill",
+   "His gills"
+  ],
+  "src": "Ch. 86",
+  "verified": true,
+  "id": "arlong-park-058"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "What martial art does the ponytailed fish-man use in battle?",
+  "a": "Fish-Man Karate",
+  "accept": [
+   "Fishman Karate",
+   "Fish Man Karate"
+  ],
+  "src": "Ch. 84",
+  "verified": true,
+  "id": "arlong-park-059"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Where does Nami's sister find her sitting alone, when Nami explains why she will draw for the fish-men?",
+  "a": "Their mother's grave",
+  "accept": [
+   "Mother's grave",
+   "Grave",
+   "Bell-mère's grave",
+   "Bellemere's grave"
+  ],
+  "src": "Ch. 79",
+  "verified": true,
+  "id": "arlong-park-062"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "The corrupt Marine captain claims the money Nami took from pirates belongs to whom?",
+  "a": "The government",
+  "accept": [
+   "Government",
+   "The World Government",
+   "World Government"
+  ],
+  "src": "Ch. 80",
+  "verified": true,
+  "id": "arlong-park-064"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "How many swords does the octopus fish-man wield at once?",
+  "a": "Six",
+  "accept": [
+   "6"
+  ],
+  "src": "Ch. 85",
+  "verified": true,
+  "id": "arlong-park-066"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Facing the octopus fish-man's extra blades, Zoro says his own swords differ from each other in what way, a lesson from his duel with a famed swordsman?",
+  "a": "Weight",
+  "accept": [
+   "Their weight"
+  ],
+  "src": "Ch. 85",
+  "verified": true,
+  "id": "arlong-park-067"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "How many belly did the fish-men demand for each child to keep the village alive?",
+  "a": "50,000",
+  "accept": [
+   "50000",
+   "50,000 belly",
+   "50000 belly",
+   "50 thousand"
+  ],
+  "src": "Ch. 78",
+  "verified": true,
+  "id": "arlong-park-068"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "The corrupt Marine captain commands which numbered Marine branch?",
+  "a": "16th",
+  "accept": [
+   "16",
+   "Sixteenth",
+   "16th Branch",
+   "Sixteenth Branch"
+  ],
+  "src": "Ch. 94",
+  "verified": true,
+  "id": "arlong-park-069"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "The ponytailed fish-man claims his martial art has reached what level?",
+  "a": "40",
+  "accept": [
+   "Forty",
+   "Level 40",
+   "Level forty"
+  ],
+  "src": "Ch. 84",
+  "verified": true,
+  "id": "arlong-park-072"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Luffy's feet get stuck in what hardened material at Arlong Park, just before Arlong throws him in the water?",
+  "a": "Concrete",
+  "accept": [
+   "cement",
+   "rock",
+   "stone"
+  ],
+  "src": "Ch. 83",
+  "verified": true,
+  "id": "arlong-park-074"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Usopp finally stops running and fights one of Arlong's crew alone, setting him ablaze at the end. Which fish-man is it?",
+  "a": "Chew",
+  "accept": [],
+  "src": "Ch. 87",
+  "verified": true,
+  "id": "arlong-park-075"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which blond cook kicks the rock apart to free Luffy from the bottom of the pool?",
+  "a": "Sanji",
+  "accept": [],
+  "src": "Ch. 89",
+  "verified": true,
+  "id": "arlong-park-077"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which Marine officer crashes the village's victory party and claims Arlong's riches?",
+  "a": "Nezumi",
+  "accept": [],
+  "src": "Ch. 94",
+  "verified": true,
+  "id": "arlong-park-078"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "At whose grave does Nami decide to become a pirate?",
+  "a": "Bell-mere",
+  "accept": [
+   "Bellemere",
+   "Bell-mère",
+   "Bellemère"
+  ],
+  "src": "Ch. 94",
+  "verified": true,
+  "id": "arlong-park-079"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "After beating Arlong, what does Luffy declare Nami is to him?",
+  "a": "Friend",
+  "accept": [
+   "His friend",
+   "My friend",
+   "A friend"
+  ],
+  "src": "Ch. 94",
+  "verified": true,
+  "id": "arlong-park-080"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Which village physician treats Zoro's injuries after the fight?",
+  "a": "Dr. Nako",
+  "accept": [
+   "Nako",
+   "Doctor Nako"
+  ],
+  "src": "Ch. 94",
+  "verified": true,
+  "id": "arlong-park-081"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Luffy's rubber body comes from which Devil Fruit?",
+  "a": "Gomu Gomu no Mi",
+  "accept": [
+   "Gomu Gomu"
+  ],
+  "src": "Ch. 1",
+  "verified": true,
+  "id": "arlong-park-082"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "In which village does Arlong Park stand?",
+  "a": "Cocoyasi",
+  "accept": [
+   "Cocoyasi Village"
+  ],
+  "src": "Ch. 87",
+  "verified": true,
+  "id": "arlong-park-083"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Arlong is a shark fish-man. What can he grow back in his mouth, stronger each time, after Luffy knocks them out?",
+  "a": "Teeth",
+  "accept": [
+   "His teeth"
+  ],
+  "src": "Ch. 90",
+  "verified": true,
+  "id": "arlong-park-084"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "While underwater, which girl from the village protects the blond cook from Hatchan's punches?",
+  "a": "Nojiko",
+  "accept": [],
+  "src": "Ch. 89",
+  "verified": true,
+  "id": "arlong-park-086"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Against Arlong's charging attacks, Luffy stretches what body parts into a guard, then into a net?",
+  "a": "Fingers",
+  "accept": [
+   "His fingers"
+  ],
+  "src": "Ch. 92",
+  "verified": true,
+  "id": "arlong-park-087"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Usopp lures the water-using fish-man with a flying bottle of which drink, then shatters it to soak him?",
+  "a": "Rum",
+  "accept": [],
+  "src": "Ch. 87",
+  "verified": true,
+  "id": "arlong-park-088"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Besides a musician, what kind of crewmate does Luffy say the crew still needs?",
+  "a": "Doctor",
+  "accept": [
+   "A doctor"
+  ],
+  "src": "Ch. 94",
+  "verified": true,
+  "id": "arlong-park-089"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Johnny and Yosaku part ways with the crew to go back to which work?",
+  "a": "Bounty hunting",
+  "accept": [
+   "Bounty hunters",
+   "Being bounty hunters",
+   "Hunting bounties"
+  ],
+  "src": "Ch. 95",
+  "verified": true,
+  "id": "arlong-park-090"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "As a baby, Nami cried at Genzo's stern face, so he pinned which toy to his hat to make her laugh?",
+  "a": "Pinwheel",
+  "accept": [
+   "A pinwheel"
+  ],
+  "src": "Ch. 95",
+  "verified": true,
+  "id": "arlong-park-091"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Luffy uses a fallen fish-man as what against Arlong's attack, which enrages Arlong?",
+  "a": "Shield",
+  "accept": [
+   "A shield",
+   "Human shield"
+  ],
+  "src": "Ch. 90",
+  "verified": true,
+  "id": "arlong-park-092"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Luffy kicks which piece of furniture of Nami's out of her cartography room?",
+  "a": "Desk",
+  "accept": [
+   "Her desk",
+   "Drafting desk"
+  ],
+  "src": "Ch. 93",
+  "verified": true,
+  "id": "arlong-park-096"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Genzo warns Luffy that if he ever takes what away from Nami, Genzo will make him pay with his life?",
+  "a": "Her smile",
+  "accept": [
+   "Smile",
+   "Nami's smile"
+  ],
+  "src": "Ch. 95",
+  "verified": true,
+  "id": "arlong-park-097"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "The village physician says Arlong's mark cannot be fully removed without leaving what?",
+  "a": "Scar",
+  "accept": [
+   "A scar"
+  ],
+  "src": "Ch. 95",
+  "verified": true,
+  "id": "arlong-park-098"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Nami's new tattoo pairs Genzo's toy with which fruit?",
+  "a": "Orange",
+  "accept": [
+   "Tangerine",
+   "Mikan",
+   "An orange"
+  ],
+  "src": "Ch. 95",
+  "verified": true,
+  "id": "arlong-park-099"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Whom does Nami leave her huge stash of stolen money with before sailing?",
+  "a": "The villagers",
+  "accept": [
+   "Villagers",
+   "Cocoyasi villagers",
+   "People of Cocoyasi"
+  ],
+  "src": "Ch. 95",
+  "verified": true,
+  "id": "arlong-park-101"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Hatchan dives after the cook to attack him, but faints again underwater when what reopens?",
+  "a": "His wounds",
+  "accept": [
+   "Wounds",
+   "Hatchan's wounds"
+  ],
+  "src": "Ch. 89",
+  "verified": true,
+  "id": "arlong-park-102"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "What named shot lets Usopp fake his death in front of the water-using fish-man?",
+  "a": "Ketchup Star",
+  "accept": [
+   "Ketchup Boshi",
+   "Ketchupboshi"
+  ],
+  "src": "Ch. 87",
+  "verified": true,
+  "id": "arlong-park-104"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Usopp finishes the fish-man with which fire-starting shot?",
+  "a": "Kaen Boshi",
+  "accept": [
+   "Kaenboshi"
+  ],
+  "src": "Ch. 87",
+  "verified": true,
+  "id": "arlong-park-105"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Which Usopp shot shatters the flying bottle, cutting and soaking his enemy?",
+  "a": "Namari Boshi",
+  "accept": [
+   "Namariboshi"
+  ],
+  "src": "Ch. 87",
+  "verified": true,
+  "id": "arlong-park-106"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "What is the name of Arlong's huge zanbato that he pulls out of a wall of his building?",
+  "a": "Kiribachi",
+  "accept": [],
+  "src": "Ch. 92",
+  "verified": true,
+  "id": "arlong-park-107"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "When Arlong goes berserk, the cook says his eyes look like those of which rampaging sea creature?",
+  "a": "Sea King",
+  "accept": [
+   "A Sea King",
+   "Sea Kings"
+  ],
+  "src": "Ch. 92",
+  "verified": true,
+  "id": "arlong-park-109"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "What does Luffy notice caked on the pen in Nami's room?",
+  "a": "Blood",
+  "accept": [
+   "Dried blood"
+  ],
+  "src": "Ch. 92",
+  "verified": true,
+  "id": "arlong-park-110"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "At night Genzo pours which drink on the grave of Nami's mother?",
+  "a": "Sake",
+  "accept": [],
+  "src": "Ch. 95",
+  "verified": true,
+  "id": "arlong-park-111"
+ }
+]
