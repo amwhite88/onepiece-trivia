@@ -1089,5 +1089,293 @@
   "src": "Ch. 95",
   "verified": true,
   "id": "arlong-park-111"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "Nami walks into Arlong Park while her friends are losing. What does she tell Arlong she came to do?",
+  "a": "Kill him",
+  "accept": [
+   "To kill him",
+   "Kill Arlong",
+   "Kill"
+  ],
+  "src": "Ch. 88",
+  "verified": true,
+  "id": "arlong-park-112"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "In the pool fight, Luffy goes after the long part of Arlong's face and later breaks it. Which part is it?",
+  "a": "Nose",
+  "accept": [
+   "His nose",
+   "Arlong's nose"
+  ],
+  "src": "Ch. 93",
+  "verified": true,
+  "id": "arlong-park-113"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "To convince the fish-men of her loyalty, Nami kicks Usopp into what?",
+  "a": "The sea",
+  "accept": [
+   "S",
+   "e",
+   "a",
+   " ",
+   " ",
+   "T",
+   "h",
+   "e",
+   " ",
+   "o",
+   "c",
+   "e",
+   "a",
+   "n",
+   " ",
+   " ",
+   "O",
+   "c",
+   "e",
+   "a",
+   "n"
+  ],
+  "src": "Ch. 74",
+  "verified": true,
+  "id": "arlong-park-114"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 1,
+  "q": "What is Genzo's job in Cocoyasi Village, when he catches young Nami stealing?",
+  "a": "Sheriff",
+  "accept": [
+   "Policeman",
+   "Police officer",
+   "Village sheriff",
+   "Village policeman",
+   "Constable"
+  ],
+  "src": "Ch. 77",
+  "verified": true,
+  "id": "arlong-park-115"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "Luffy grabs the beast Momoo by the horns and swings him in a huge circle, smashing the fish-men. Which Gomu Gomu move is this?",
+  "a": "Gomu Gomu no Kazaguruma",
+  "accept": [
+   "Kazaguruma",
+   "Gomu Gomu Kazaguruma"
+  ],
+  "src": "Ch. 82",
+  "verified": true,
+  "id": "arlong-park-118"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "When Luffy stomps Arlong down through the floors of the tower, what happens to the tower?",
+  "a": "It collapses",
+  "accept": [
+   "Collapses",
+   "It falls",
+   "It crumbles",
+   "Crumbles",
+   "Falls apart"
+  ],
+  "src": "Ch. 93",
+  "verified": true,
+  "id": "arlong-park-119"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "When Kuroobi blasts Sanji through a wall, Sanji says whose kicks are far stronger than Kuroobi's punch?",
+  "a": "Zeff",
+  "accept": [
+   "Red-Leg Zeff",
+   "Zeff the Red-Leg"
+  ],
+  "src": "Ch. 84",
+  "verified": true,
+  "id": "arlong-park-120"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "In Nami's mapmaking room, Luffy kicks so high that his stretched leg goes through which part of the tower?",
+  "a": "Roof",
+  "accept": [
+   "The roof",
+   "Ceiling",
+   "The ceiling"
+  ],
+  "src": "Ch. 93",
+  "verified": true,
+  "id": "arlong-park-121"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 2,
+  "q": "With the book she needed, young Nami draws her first map of what?",
+  "a": "The island",
+  "accept": [
+   "Island",
+   "Her island",
+   "Her home island",
+   "Their island"
+  ],
+  "src": "Ch. 77",
+  "verified": true,
+  "id": "arlong-park-122"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Arlong floors Zoro and Sanji, who cough up blood, just by throwing a plain, everyday liquid at them. What liquid?",
+  "a": "Water",
+  "accept": [
+   "Some water",
+   "Seawater",
+   "Sea water"
+  ],
+  "src": "Ch. 88",
+  "verified": true,
+  "id": "arlong-park-123"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Luffy tells Arlong he cannot navigate, cook, or lie like his crewmates. What fighting skill can he also not use?",
+  "a": "Swords",
+  "accept": [
+   "Use swords",
+   "Swordsmanship",
+   "Fight with swords",
+   "Use a sword",
+   "Sword"
+  ],
+  "src": "Ch. 90",
+  "verified": true,
+  "id": "arlong-park-124"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Arlong clamps his jaws onto which joint of Luffy's arm, so that a second more would have cost Luffy the arm?",
+  "a": "Elbow",
+  "accept": [
+   "His elbow",
+   "Right elbow",
+   "Luffy's elbow"
+  ],
+  "src": "Ch. 91",
+  "verified": true,
+  "id": "arlong-park-125"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "Hatchan throws his arms wide to open Zoro's guard, then hits him with what, sending him into the air?",
+  "a": "A headbutt",
+  "accept": [
+   "Headbutt",
+   "Head butt",
+   "His head"
+  ],
+  "src": "Ch. 85",
+  "verified": true,
+  "id": "arlong-park-127"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 3,
+  "q": "After balancing on Hatchan's spinning swords, Zoro slices which part of Hatchan's body?",
+  "a": "Hands",
+  "accept": [
+   "His hands",
+   "Hatchan's hands"
+  ],
+  "src": "Ch. 85",
+  "verified": true,
+  "id": "arlong-park-128"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "How many belly does Arlong demand from each adult villager to stay alive?",
+  "a": "100,000",
+  "accept": [
+   "100000",
+   "100,000 belly",
+   "100000 belly",
+   "100 thousand",
+   "One hundred thousand"
+  ],
+  "src": "Ch. 78",
+  "verified": true,
+  "id": "arlong-park-129"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Which Usopp shot does he fire at Arlong to draw his attention while Sanji dives to free Luffy?",
+  "a": "Tamago Boshi",
+  "accept": [
+   "Tamagoboshi",
+   "Egg Star",
+   "Tamago Star"
+  ],
+  "src": "Ch. 88",
+  "verified": true,
+  "id": "arlong-park-130"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Besides a hammer, which stretchy item does Usopp use against Chew to knock him out?",
+  "a": "Rubber band",
+  "accept": [
+   "Rubber bands",
+   "Rubberband",
+   "Wagomu",
+   "Usopp Wagomu"
+  ],
+  "src": "Ch. 88",
+  "verified": true,
+  "id": "arlong-park-131"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "Kuroobi drags Sanji to the sea floor so fast that a sudden change in what makes Sanji cough blood?",
+  "a": "Pressure",
+  "accept": [
+   "Water pressure",
+   "The pressure"
+  ],
+  "src": "Ch. 86",
+  "verified": true,
+  "id": "arlong-park-132"
+ },
+ {
+  "arc": "arlong-park",
+  "lvl": 4,
+  "q": "When Marines try to search her house for her money, Nami swings what weapon at them?",
+  "a": "Staff",
+  "accept": [
+   "Her staff",
+   "A staff"
+  ],
+  "src": "Ch. 80",
+  "verified": true,
+  "id": "arlong-park-133"
  }
 ]
