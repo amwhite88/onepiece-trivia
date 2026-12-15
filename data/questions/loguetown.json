@@ -1,0 +1,651 @@
+[
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "What is the name of the last town of East Blue, where the legendary pirate who left behind the great treasure was born and executed?",
+  "a": "Loguetown",
+  "accept": [
+   "Logue Town"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-001"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "The Marines give Luffy his first wanted poster after he defeats several East Blue pirates. How many berries is his bounty?",
+  "a": "30,000,000",
+  "accept": [
+   "30000000",
+   "30 million",
+   "30,000,000 berries",
+   "30 million berries"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-002"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "At the start, what kind of fruit does Luffy try to take from Nami's trees on the ship?",
+  "a": "Mikan",
+  "accept": [
+   "Tangerines",
+   "Tangerine",
+   "Mikans",
+   "Mandarin oranges",
+   "Mandarins",
+   "Oranges",
+   "Orange"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-003"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "In town, Zoro helps a swordswoman and is stunned that she looks identical to his late childhood friend. What was that friend's name?",
+  "a": "Kuina",
+  "accept": [],
+  "src": "96",
+  "verified": true,
+  "id": "loguetown-004"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "Which Marine captain, who smokes two cigars at once, hunts Luffy through the town?",
+  "a": "Smoker",
+  "accept": [],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-005"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "What is the name of the Marine swordswoman who works under that cigar-smoking captain?",
+  "a": "Tashigi",
+  "accept": [],
+  "src": "98",
+  "verified": true,
+  "id": "loguetown-006"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "Locked onto the execution platform, Luffy shouts what title he will earn, stunning everyone watching?",
+  "a": "Pirate King",
+  "accept": [
+   "The Pirate King",
+   "King of the Pirates",
+   "King of the pirates"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-007"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "What shatters the execution platform just as Luffy is about to be beheaded?",
+  "a": "Lightning",
+  "accept": [
+   "A lightning bolt",
+   "Lightning bolt",
+   "Lightning strike",
+   "A lightning strike",
+   "Thunder"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-008"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "Which former pirate captain, once a heavyset woman Luffy punched in the early chapters, returns looking slim and beautiful?",
+  "a": "Alvida",
+  "accept": [],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-009"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "Which red-nosed clown pirate captain, an old enemy from Orange Town, teams up with her to kill Luffy?",
+  "a": "Buggy",
+  "accept": [
+   "Buggy the Clown"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-010"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "A Marine captain traps a clown pirate and his ally in a net made of what material that cancels Devil Fruit powers?",
+  "a": "Seastone",
+  "accept": [
+   "Sea stone",
+   "Kairoseki",
+   "Sea prism stone"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-011"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "After leaving the town, the Straw Hats sail for which famous, dangerous sea?",
+  "a": "Grand Line",
+  "accept": [
+   "The Grand Line"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-012"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 1,
+  "q": "As the crew shops, what kind of bad weather does Nami warn is on the way?",
+  "a": "Storm",
+  "accept": [
+   "A storm",
+   "Rain",
+   "Thunderstorm",
+   "Stormy weather"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-013"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "What is the name of the shop owner who runs the weapons store where Zoro looks for new swords?",
+  "a": "Ipponmatsu",
+  "accept": [
+   "Ippon Matsu",
+   "Ippon-Matsu"
+  ],
+  "src": "Ch. 97",
+  "verified": true,
+  "id": "loguetown-014"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "Which cursed sword, said to bring doom to its owners, does Zoro insist on buying despite the warnings?",
+  "a": "Sandai Kitetsu",
+  "accept": [
+   "Kitetsu",
+   "Kitetsu III"
+  ],
+  "src": "97",
+  "verified": true,
+  "id": "loguetown-015"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "Besides the cursed sword, which blade does the shop owner give Zoro for free as a gift?",
+  "a": "Yubashiri",
+  "accept": [],
+  "src": "Ch. 97",
+  "verified": true,
+  "id": "loguetown-016"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "What does the Marine swordswoman lose in a fight with two pirates, needing Zoro's help to find it?",
+  "a": "Her glasses",
+  "accept": [
+   "Glasses",
+   "Spectacles",
+   "Her spectacles"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-017"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "What Devil Fruit did the transformed former pirate captain eat, making objects slide off her skin?",
+  "a": "Sube Sube no Mi",
+  "accept": [
+   "Sube Sube",
+   "Sube Sube Fruit"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-018"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "What Devil Fruit lets the red-nosed clown captain split his body into floating pieces?",
+  "a": "Bara Bara no Mi",
+  "accept": [
+   "Bara Bara",
+   "Bara Bara Fruit"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-019"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "What do Mohji and Richie try to do to the Going Merry while the crew is away?",
+  "a": "Burn it",
+  "accept": [
+   "Set it on fire",
+   "Set fire to it",
+   "Burn the ship",
+   "Burn the Going Merry",
+   "Light it on fire"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-021"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "Which swordsman shows Shanks Luffy's wanted poster?",
+  "a": "Mihawk",
+  "accept": [
+   "Dracule Mihawk",
+   "Hawk Eyes",
+   "Hawk-Eyes",
+   "Hawkeye"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-023"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "The thing that shatters the execution platform would normally kill a person. Why is Luffy unharmed?",
+  "a": "He is made of rubber",
+  "accept": [
+   "Rubber",
+   "Because he is rubber",
+   "Rubber body",
+   "Gomu Gomu no Mi",
+   "He's rubber"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-024"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "Seeing Luffy laugh at death reminds the white-haired Marine captain of which executed pirate, who died with the same grin on the same platform?",
+  "a": "Gold Roger",
+  "accept": [
+   "Roger",
+   "Gol D. Roger",
+   "Gol D Roger",
+   "Pirate King Roger"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-025"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 2,
+  "q": "What is Zoro's dream, which he repeats as the crew sails off?",
+  "a": "To become the world's greatest swordsman",
+  "accept": [
+   "World's greatest swordsman",
+   "Greatest swordsman",
+   "Greatest swordsman in the world",
+   "Be the best swordsman in the world",
+   "Best swordsman"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-026"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "What is Sanji's dream, which he repeats as the crew sails off?",
+  "a": "All Blue",
+  "accept": [
+   "Finding All Blue",
+   "To find the All Blue",
+   "The All Blue",
+   "Find All Blue"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-027"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "Zoro's sword Wado Ichimonji is identified as one of how many blades in the 'Great Grade' of swords?",
+  "a": "21",
+  "accept": [
+   "Twenty-one",
+   "Twenty one"
+  ],
+  "src": "97",
+  "verified": true,
+  "id": "loguetown-028"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "What is Usopp's dream, which he repeats as the crew sails off?",
+  "a": "To become a brave warrior of the sea",
+  "accept": [
+   "Brave warrior of the sea",
+   "Be a brave warrior of the sea",
+   "A brave warrior of the sea"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-029"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "What is Nami's dream, which she repeats as the crew sails off?",
+  "a": "To draw a map of the whole world",
+  "accept": [
+   "Draw a map of the world",
+   "Map the world",
+   "Chart the world",
+   "Draw a world map",
+   "Make a map of the world",
+   "Draw a map of the whole world"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-030"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "What animal is Richie, who is paired with Mohji in Buggy's crew?",
+  "a": "Lion",
+  "accept": [
+   "A lion"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-031"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "On the execution platform, what bothers Luffy more than his coming death?",
+  "a": "An itchy nose",
+  "accept": [
+   "Itchy nose",
+   "His nose itches",
+   "His nose",
+   "A nose itch",
+   "Itch on his nose"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-032"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "How does Shanks react to the news of Luffy's wanted poster?",
+  "a": "He throws a party",
+  "accept": [
+   "Throws a party",
+   "Party",
+   "A party",
+   "He celebrates",
+   "Celebrates",
+   "Has a party"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-034"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "What is the name of the attack that sends Sanji crashing into a building when the white-haired Marine captain fights Luffy and Sanji?",
+  "a": "White Blow",
+  "accept": [
+   "Howaito Buro",
+   "Howaito Burou"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-035"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "By what nickname do the Marines know Zoro?",
+  "a": "Pirate Hunter",
+  "accept": [
+   "The Pirate Hunter",
+   "Pirate Hunter Zoro"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-036"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "How many years earlier was the legendary pirate executed on the same platform Luffy is chained to?",
+  "a": "22",
+  "accept": [
+   "Twenty-two",
+   "Twenty two",
+   "22 years"
+  ],
+  "src": "Ch. 99",
+  "verified": true,
+  "id": "loguetown-037"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 3,
+  "q": "Luffy climbs onto which famous structure, where a legendary pirate once died, while his crew shops?",
+  "a": "The execution platform",
+  "accept": [
+   "Execution platform",
+   "The scaffold",
+   "Scaffold",
+   "Execution scaffold",
+   "Roger's execution platform"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-038"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "The Marines list three wanted pirates in the town: 'the Clown', Luffy, and the woman known as 'the ___'. Fill in the blank with her epithet.",
+  "a": "Iron Mace",
+  "accept": [
+   "The Iron Mace",
+   "Tetsubo"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-039"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "What is the name of the mayor of Luffy's home village, Foosha, who is unhappy about Luffy's fame?",
+  "a": "Woop Slap",
+  "accept": [
+   "Mayor Woop Slap",
+   "Woopslap",
+   "Whoop Slap"
+  ],
+  "src": "Ch. 96",
+  "verified": true,
+  "id": "loguetown-040"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "Which member of Buggy's crew locks Luffy's head into the execution platform?",
+  "a": "Cabaji",
+  "accept": [
+   "Cabaji the Acrobat"
+  ],
+  "src": "Ch. 98",
+  "verified": true,
+  "id": "loguetown-041"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "What does the Marine swordswoman say she will do about fine swords held by criminals?",
+  "a": "Take them back",
+  "accept": [
+   "Confiscate them",
+   "Reclaim them",
+   "Collect them",
+   "Take them",
+   "Get them back",
+   "Seize them"
+  ],
+  "src": "Ch. 97",
+  "verified": true,
+  "id": "loguetown-042"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "As the white-haired Marine captain prepares the killing blow, a mysterious hooded man stops him. What sudden force throws everyone apart and sends Luffy back to his crew?",
+  "a": "A strong gust of wind",
+  "accept": [
+   "Wind",
+   "A gust of wind",
+   "Gust of wind",
+   "Strong wind",
+   "A powerful gust"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-043"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "After Zoro defeats and spares her, what does the Marine swordswoman angrily ask he spared her because of?",
+  "a": "Because she is a woman",
+  "accept": [
+   "Being a woman",
+   "She is a woman",
+   "Because I'm a woman",
+   "A woman"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-044"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "How many swords make up the top grade of sword ranking, above the 'Great Grade'?",
+  "a": "12",
+  "accept": [
+   "Twelve"
+  ],
+  "src": "97",
+  "verified": true,
+  "id": "loguetown-045"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "How many swords are in the 'Skillful' grade, the third and lowest of the three named grades?",
+  "a": "50",
+  "accept": [
+   "Fifty"
+  ],
+  "src": "97",
+  "verified": true,
+  "id": "loguetown-046"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "What is the Japanese name of the top grade of swords?",
+  "a": "Saijo O Wazamono",
+  "accept": [
+   "Saijou O Wazamono",
+   "Saijo Wazamono",
+   "Saijo O Wazamono grade",
+   "Supreme Grade"
+  ],
+  "src": "Ch. 97",
+  "verified": true,
+  "id": "loguetown-047"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "What is the Japanese name of the 'Great Grade' of swords?",
+  "a": "O Wazamono",
+  "accept": [
+   "Wazamono",
+   "Ou Wazamono",
+   "Great Grade"
+  ],
+  "src": "97",
+  "verified": true,
+  "id": "loguetown-048"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "What is the Japanese name of the 'Skillful' grade of swords?",
+  "a": "Ryo Wazamono",
+  "accept": [
+   "Ryou Wazamono",
+   "Ryo Wazomono",
+   "Skillful Grade"
+  ],
+  "src": "Ch. 97",
+  "verified": true,
+  "id": "loguetown-049"
+ },
+ {
+  "arc": "loguetown",
+  "lvl": 4,
+  "q": "What Devil Fruit gives the white-haired Marine captain his smoke body?",
+  "a": "Moku Moku no Mi",
+  "accept": [
+   "Moku Moku",
+   "Moku Moku Fruit"
+  ],
+  "src": "Ch. 100",
+  "verified": true,
+  "id": "loguetown-050"
+ }
+]
