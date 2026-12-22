@@ -1,0 +1,651 @@
+[
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "What is the name of the mountain that ships climb to get into the Grand Line?",
+  "a": "Reverse Mountain",
+  "accept": [],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-001"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "What is the name of the huge red continent that the entrance mountain sits on?",
+  "a": "Red Line",
+  "accept": [
+   "The Red Line"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-002"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "To save the ship from crashing at the canal entrance, Luffy uses his rubber body and turns himself into what?",
+  "a": "Balloon",
+  "accept": [
+   "A balloon",
+   "Gomu Gomu no Fusen",
+   "Gomu Gomu no Fuusen",
+   "Fusen",
+   "Rubber balloon"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-003"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "What kind of gigantic sea monsters surround the Straw Hats when they drift into the windless waters?",
+  "a": "Sea Kings",
+  "accept": [
+   "Sea King"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-004"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "After the fight with the giant whale, which crew member gets busy repairing the damaged Going Merry?",
+  "a": "Usopp",
+  "accept": [],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-005"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "Where on the whale does Luffy punch it, after his favorite seat gets broken?",
+  "a": "Eye",
+  "accept": [
+   "The eye",
+   "In the eye",
+   "Its eye",
+   "His eye"
+  ],
+  "src": "Ch. 102",
+  "verified": true,
+  "id": "reverse-mountain-006"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "What is the name of the giant whale the Straw Hats meet at the entrance to the Grand Line?",
+  "a": "Laboon",
+  "accept": [],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-007"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "What is the name of the lighthouse keeper who looks after the giant whale?",
+  "a": "Crocus",
+  "accept": [],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-008"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "The whale has spent many years waiting for a certain group to come back. What kind of group were they?",
+  "a": "Pirates",
+  "accept": [
+   "Pirate crew",
+   "A pirate crew",
+   "Pirate",
+   "His pirate crew",
+   "A crew of pirates"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-009"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "What does Luffy paint on the whale's head as a sign of their promise?",
+  "a": "Jolly Roger",
+  "accept": [
+   "The Jolly Roger",
+   "Straw Hat Jolly Roger",
+   "Pirate flag",
+   "His pirate flag",
+   "Straw Hat flag",
+   "Flag",
+   "Skull and crossbones"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-010"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "What is the name of the special compass needed to navigate the Grand Line?",
+  "a": "Log Pose",
+  "accept": [
+   "Logpose",
+   "The Log Pose"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-011"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 1,
+  "q": "Who kicks Luffy so hard that the crew's special compass gets smashed?",
+  "a": "Sanji",
+  "accept": [],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-012"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What kind of dangerous, windless waters lie on both sides of the Grand Line?",
+  "a": "Calm Belt",
+  "accept": [
+   "The Calm Belt",
+   "Calm Belts"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-013"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What does a giant sea monster do that blasts the Going Merry off its head and back into the storm?",
+  "a": "Sneeze",
+  "accept": [
+   "It sneezes",
+   "Sneezes",
+   "Sneezing",
+   "A sneeze"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-014"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "How many canals of seawater run up the mountain from the surrounding seas?",
+  "a": "Four",
+  "accept": [
+   "4"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-015"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What part of the Going Merry's steering breaks just as the crew tries to line up with the canal?",
+  "a": "Rudder",
+  "accept": [
+   "The rudder",
+   "Tiller",
+   "The tiller",
+   "Whipstaff",
+   "Helm",
+   "The helm"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-016"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "Which weapon on the ship is fired to try to stop it from crashing into the giant animal?",
+  "a": "Cannon",
+  "accept": [
+   "A cannon",
+   "The cannon",
+   "Cannons"
+  ],
+  "src": "Ch. 102",
+  "verified": true,
+  "id": "reverse-mountain-017"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What part of the Going Merry, Luffy's favorite seat, breaks off when the ship bumps into the whale?",
+  "a": "Figurehead",
+  "accept": [
+   "The figurehead",
+   "Ram head",
+   "Sheep head",
+   "Sheep figurehead",
+   "Ram figurehead",
+   "Merry's head"
+  ],
+  "src": "Ch. 102",
+  "verified": true,
+  "id": "reverse-mountain-018"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What kind of huge sea creature gets harpooned inside the whale, to the crew's surprise?",
+  "a": "Squid",
+  "accept": [
+   "Giant squid",
+   "A squid",
+   "A giant squid"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-019"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "Why do the man and woman with bazookas want to kill the whale? They want its what?",
+  "a": "Meat",
+  "accept": [
+   "Its meat",
+   "Whale meat"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-020"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "Which of the Blue seas did the whale originally come from?",
+  "a": "West Blue",
+  "accept": [
+   "West",
+   "The West Blue"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-021"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What does the lighthouse keeper inject into the whale to calm it down when it starts thrashing?",
+  "a": "Sedative",
+  "accept": [
+   "A sedative",
+   "Tranquilizer",
+   "A tranquilizer",
+   "Tranquiliser",
+   "Sleeping medicine",
+   "Sleeping drug",
+   "Sleep medicine"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-022"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What was the lighthouse keeper's profession, which explains how he can treat the whale from inside?",
+  "a": "Doctor",
+  "accept": [
+   "A doctor",
+   "Physician",
+   "Surgeon",
+   "Ship's doctor"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-023"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 2,
+  "q": "What does Luffy rip off his own ship and jab into the whale to start a fight?",
+  "a": "Mast",
+  "accept": [
+   "The mast",
+   "Main mast",
+   "Mainmast",
+   "The main mast"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-024"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "Zoro doubts you can sail up a mountain and suggests simply entering the Grand Line from which direction?",
+  "a": "South",
+  "accept": [
+   "The south",
+   "From the south"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-025"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "Luffy stays outside when the ship is swallowed. What does he spot on the whale's skin that lets him get inside?",
+  "a": "Hatch",
+  "accept": [
+   "A hatch",
+   "Metal hatch",
+   "A metal hatch",
+   "Door",
+   "A door",
+   "Metal door",
+   "Trapdoor"
+  ],
+  "src": "Ch. 102",
+  "verified": true,
+  "id": "reverse-mountain-026"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "What is the name of the cape where the lighthouse keeper works?",
+  "a": "Twin Cape",
+  "accept": [
+   "Twin Capes",
+   "The Twin Capes",
+   "Futago Misaki"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-027"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "What is the male agent with the crown, who comes to hunt the whale, called?",
+  "a": "Mr. 9",
+  "accept": [
+   "Mister 9",
+   "Mr Nine",
+   "Mister Nine"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-028"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "What is the code name of the female agent who comes to hunt the whale with a bazooka?",
+  "a": "Miss Wednesday",
+  "accept": [
+   "Ms. Wednesday"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-029"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "To keep the mark Luffy painted from being damaged, what must the whale stop doing?",
+  "a": "Ramming the Red Line",
+  "accept": [
+   "Ramming",
+   "Ramming the mountain",
+   "Ramming its head",
+   "Ramming the wall",
+   "Hitting its head",
+   "Hitting the Red Line",
+   "Hitting the mountain",
+   "Banging its head",
+   "Bashing its head",
+   "Headbutting",
+   "Headbutting the mountain",
+   "Headbutting the Red Line",
+   "Smashing its head"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-030"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "About how many years has the whale been waiting for its old crew to return?",
+  "a": "50",
+  "accept": [
+   "Fifty",
+   "50 years",
+   "Fifty years"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-031"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "For how many years did the lighthouse keeper once spend working with a crew out at sea?",
+  "a": "Three",
+  "accept": [
+   "3",
+   "3 years",
+   "Three years"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-032"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "Luffy stops the battle with the whale partway and says they will finish it later. What result does he declare for now?",
+  "a": "Draw",
+  "accept": [
+   "A draw",
+   "Tie",
+   "A tie"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-033"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "To which town do the two agents beg the Straw Hats to take them?",
+  "a": "Whisky Peak",
+  "accept": [
+   "Whiskey Peak"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-034"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "According to the lighthouse keeper, how many different magnetic routes start from the mountain?",
+  "a": "Seven",
+  "accept": [
+   "7"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-035"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 3,
+  "q": "Which kind of animal, partnered with a bird, drops a bomb on the two agents?",
+  "a": "Otter",
+  "accept": [
+   "An otter",
+   "Sea otter",
+   "A sea otter"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-036"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "When Nami orders everyone to row in the windless sea, one crewmate protests that the Going Merry is not what?",
+  "a": "Rowboat",
+  "accept": [
+   "A rowboat",
+   "Row boat",
+   "A row boat",
+   "Rowing boat",
+   "A rowing boat"
+  ],
+  "src": "Ch. 101",
+  "verified": true,
+  "id": "reverse-mountain-037"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "When Luffy gets inside the whale's body on his own, what kind of passage does he find himself in?",
+  "a": "Tunnel",
+  "accept": [
+   "A tunnel",
+   "Corridor",
+   "A corridor",
+   "Passage"
+  ],
+  "src": "Ch. 102",
+  "verified": true,
+  "id": "reverse-mountain-038"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "The crew thinks they see open sky inside the whale. What is that sky really?",
+  "a": "Painting",
+  "accept": [
+   "Paint",
+   "Painted",
+   "A painting",
+   "Painted on",
+   "It is painted",
+   "A painted sky"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-039"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "The water the Going Merry floats on inside the whale is really what?",
+  "a": "Stomach acid",
+  "accept": [
+   "Acid",
+   "Gastric acid",
+   "Stomach juice",
+   "Digestive juice",
+   "Digestive fluid"
+  ],
+  "src": "Ch. 103",
+  "verified": true,
+  "id": "reverse-mountain-040"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "Luffy asks the lighthouse keeper to join the crew. What reason does he give for saying no: he is too what?",
+  "a": "Old",
+  "accept": [
+   "Too old",
+   "Old age"
+  ],
+  "src": "Ch. 104",
+  "verified": true,
+  "id": "reverse-mountain-041"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "The lighthouse keeper says the Grand Line's islands are full of what, which throws the sea's magnetism into chaos?",
+  "a": "Minerals",
+  "accept": [
+   "Mineral",
+   "Magnetic minerals",
+   "Ore"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-042"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "What is the name of the legendary final island that the lighthouse keeper says all the magnetic routes lead toward?",
+  "a": "Raftel",
+  "accept": [
+   "Laugh Tale"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-043"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "What kind of bird flies the bomber that attacks the two agents?",
+  "a": "Vulture",
+  "accept": [
+   "A vulture"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-044"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "As the crew sails away, the lighthouse keeper silently asks a dead man whether these are the ones they waited for. Who?",
+  "a": "Roger",
+  "accept": [
+   "Gol D. Roger",
+   "Gold Roger",
+   "Gol D Roger"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-045"
+ },
+ {
+  "arc": "reverse-mountain",
+  "lvl": 4,
+  "q": "What does Nami's ordinary compass start doing that tells her something is very wrong?",
+  "a": "Spinning",
+  "accept": [
+   "It spins",
+   "Spins",
+   "Spinning around",
+   "Spinning wildly",
+   "Going round in circles",
+   "Spinning in circles"
+  ],
+  "src": "Ch. 105",
+  "verified": true,
+  "id": "reverse-mountain-046"
+ }
+]
