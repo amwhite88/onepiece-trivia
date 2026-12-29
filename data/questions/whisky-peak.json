@@ -1,0 +1,641 @@
+[
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "At the welcome feast, which crew member keeps a crowd entertained by telling stories?",
+  "a": "Usopp",
+  "accept": [],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-002"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "At the feast, which crew member is busy flirting with a whole crowd of women?",
+  "a": "Sanji",
+  "accept": [],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-003"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "The friendly townspeople actually make their living by turning in pirates to collect what?",
+  "a": "Bounties",
+  "accept": [
+   "Bounty",
+   "Bounty money",
+   "Pirate bounties",
+   "Rewards",
+   "Reward"
+  ],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-004"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "Luffy sleeps through a fight with a body part so swollen from feasting that Zoro bounces off it like a trampoline. Which body part?",
+  "a": "Belly",
+  "accept": [
+   "His belly",
+   "Stomach",
+   "His stomach",
+   "Tummy",
+   "His tummy",
+   "Gut"
+  ],
+  "src": "Ch. 109",
+  "verified": true,
+  "id": "whisky-peak-005"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "The female agent who came aboard at the lighthouse turns out to have what royal title?",
+  "a": "Princess",
+  "accept": [
+   "A princess"
+  ],
+  "src": "Ch. 110",
+  "verified": true,
+  "id": "whisky-peak-006"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "How many berries does Nami demand for saving Miss Wednesday?",
+  "a": "1 billion",
+  "accept": [
+   "1,000,000,000",
+   "One billion",
+   "A billion",
+   "1 billion berries",
+   "One billion berries",
+   "1000000000 berries",
+   "1 billion belly"
+  ],
+  "src": "Ch. 110",
+  "verified": true,
+  "id": "whisky-peak-007"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "At the big party, what kind of contest do the navigator and the swordsman throw themselves into?",
+  "a": "Drinking",
+  "accept": [
+   "Drinking contest",
+   "A drinking contest",
+   "Drinking competition",
+   "Drink",
+   "Booze",
+   "Who can drink the most"
+  ],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-008"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "How does Nami finally stop the two Straw Hats who are brawling with each other?",
+  "a": "Punches them",
+  "accept": [
+   "She punches them",
+   "Hits them",
+   "She hits them",
+   "Punching them",
+   "Hitting them",
+   "Punch",
+   "Punches",
+   "Hit",
+   "Beats them up",
+   "Knocks them on the head",
+   "Bonks them"
+  ],
+  "src": "Ch. 113",
+  "verified": true,
+  "id": "whisky-peak-009"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "What item of Luffy's ends up in the hand of the mysterious woman who appears on the ship?",
+  "a": "Straw hat",
+  "accept": [
+   "His straw hat",
+   "Hat",
+   "His hat",
+   "The straw hat"
+  ],
+  "src": "Ch. 114",
+  "verified": true,
+  "id": "whisky-peak-010"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "What does Luffy do to the navigation gadget that the mysterious woman tosses to the crew?",
+  "a": "Breaks it",
+  "accept": [
+   "Break it",
+   "Crushes it",
+   "Crush it",
+   "Smashes it",
+   "Smash it",
+   "Destroys it",
+   "Destroy it",
+   "Breaks",
+   "Crushes",
+   "Smashes",
+   "Destroys"
+  ],
+  "src": "Ch. 114",
+  "verified": true,
+  "id": "whisky-peak-011"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 1,
+  "q": "While fighting the wild weather, what does Luffy build on the deck out of snow?",
+  "a": "Snowman",
+  "accept": [
+   "A snowman"
+  ],
+  "src": "Ch. 106",
+  "verified": true,
+  "id": "whisky-peak-012"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What giant plants do the mountains of the first island look like from the sea?",
+  "a": "Cactus",
+  "accept": [
+   "Cacti",
+   "Cactuses",
+   "Giant cacti"
+  ],
+  "src": "Ch. 106",
+  "verified": true,
+  "id": "whisky-peak-014"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "The man who introduces himself as the town's mayor is really an agent with which code name?",
+  "a": "Mr. 8",
+  "accept": [
+   "Mister 8",
+   "Mr Eight",
+   "Mister Eight"
+  ],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-015"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "The burly female agent at the party spends it disguised as what?",
+  "a": "Nun",
+  "accept": [
+   "A nun"
+  ],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-016"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "Before confronting the hunters from a rooftop, how had Zoro fooled them into thinking he was no threat?",
+  "a": "Pretended to sleep",
+  "accept": [
+   "He pretended to sleep",
+   "Pretending to sleep",
+   "Pretended to be asleep",
+   "Fake sleeping",
+   "Faked sleeping",
+   "Pretended to pass out",
+   "Pretended to be passed out",
+   "Passed out",
+   "Pretended to be drunk",
+   "Pretending to be drunk",
+   "Acted drunk",
+   "Sleeping"
+  ],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-017"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What secret organization do the townspeople secretly work for?",
+  "a": "Baroque Works",
+  "accept": [],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-018"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "Roughly how many enemy agents does the swordsman take on by himself?",
+  "a": "100",
+  "accept": [
+   "One hundred",
+   "A hundred",
+   "Hundred"
+  ],
+  "src": "Ch. 108",
+  "verified": true,
+  "id": "whisky-peak-019"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What musical instrument does the town's leader use as a gun?",
+  "a": "Saxophone",
+  "accept": [
+   "A saxophone",
+   "Sax"
+  ],
+  "src": "Ch. 109",
+  "verified": true,
+  "id": "whisky-peak-020"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What is the name of the big duck that Miss Wednesday rides?",
+  "a": "Karoo",
+  "accept": [
+   "Carue",
+   "Karu",
+   "Karuh"
+  ],
+  "src": "Ch. 109",
+  "verified": true,
+  "id": "whisky-peak-021"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What is the name of the kingdom Miss Wednesday comes from?",
+  "a": "Alabasta",
+  "accept": [
+   "Arabasta"
+  ],
+  "src": "Ch. 110",
+  "verified": true,
+  "id": "whisky-peak-022"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What secret had Nami been keeping at the party, so she was never really caught off guard?",
+  "a": "She was not drunk",
+  "accept": [
+   "Not drunk",
+   "She wasn't drunk",
+   "She was pretending to be drunk",
+   "Pretending to be drunk",
+   "Faking being drunk",
+   "She was sober",
+   "Sober",
+   "Fake drunk",
+   "She faked being drunk"
+  ],
+  "src": "Ch. 111",
+  "verified": true,
+  "id": "whisky-peak-023"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What does Zoro owe Nami that she uses to force him to go and rescue Miss Wednesday?",
+  "a": "Money",
+  "accept": [
+   "A debt",
+   "Debt",
+   "A loan",
+   "Loan"
+  ],
+  "src": "Ch. 111",
+  "verified": true,
+  "id": "whisky-peak-024"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "Who does Miss Wednesday accidentally reveal is the secret boss behind the whole organization?",
+  "a": "Crocodile",
+  "accept": [
+   "Sir Crocodile"
+  ],
+  "src": "Ch. 113",
+  "verified": true,
+  "id": "whisky-peak-025"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 2,
+  "q": "What is the name of the island the Straw Hats head to next when they leave?",
+  "a": "Little Garden",
+  "accept": [],
+  "src": "Ch. 114",
+  "verified": true,
+  "id": "whisky-peak-026"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "What are the spikes covering the giant mountains really made of?",
+  "a": "Graves",
+  "accept": [
+   "Gravestones",
+   "Grave markers",
+   "Tombstones",
+   "Crosses"
+  ],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-028"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "What big object does the strongest female hunter throw at Zoro, which he slices into four pieces?",
+  "a": "Barrel",
+  "accept": [
+   "A barrel",
+   "Cask",
+   "Keg"
+  ],
+  "src": "Ch. 108",
+  "verified": true,
+  "id": "whisky-peak-029"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "What weapons does the agent who wears a crown fight with?",
+  "a": "Bats",
+  "accept": [
+   "Metal bats",
+   "Baseball bats",
+   "Two bats",
+   "Metal baseball bats"
+  ],
+  "src": "Ch. 109",
+  "verified": true,
+  "id": "whisky-peak-030"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "The mayor surprises Zoro with cannons hidden where?",
+  "a": "In his hair",
+  "accept": [
+   "Hair",
+   "His hair",
+   "His curls",
+   "In his curls"
+  ],
+  "src": "Ch. 109",
+  "verified": true,
+  "id": "whisky-peak-031"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "What is the real name of the man posing as the town's mayor?",
+  "a": "Igaram",
+  "accept": [],
+  "src": "Ch. 110",
+  "verified": true,
+  "id": "whisky-peak-032"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "What is the code name of the female agent who arrives with Mr. 5?",
+  "a": "Miss Valentine",
+  "accept": [
+   "Ms. Valentine",
+   "Valentine"
+  ],
+  "src": "Ch. 110",
+  "verified": true,
+  "id": "whisky-peak-033"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "Which Devil Fruit did Mr. 5 eat? (Japanese name)",
+  "a": "Bomu Bomu no Mi",
+  "accept": [
+   "Bomu Bomu",
+   "Bomb Bomb Fruit"
+  ],
+  "src": "Ch. 111",
+  "verified": true,
+  "id": "whisky-peak-034"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "In the secret organization, what code name does the hidden boss go by?",
+  "a": "Mr. 0",
+  "accept": [
+   "Mister 0",
+   "Mr. Zero",
+   "Mister Zero",
+   "0",
+   "Zero"
+  ],
+  "src": "Ch. 111",
+  "verified": true,
+  "id": "whisky-peak-035"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "The secret boss of the organization belongs to which powerful group of pirates who work with the World Government?",
+  "a": "Seven Warlords of the Sea",
+  "accept": [
+   "Seven Warlords",
+   "Warlords",
+   "Warlords of the Sea",
+   "The Warlords",
+   "Shichibukai",
+   "Oka Shichibukai"
+  ],
+  "src": "Ch. 113",
+  "verified": true,
+  "id": "whisky-peak-036"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "What is the name of the special compass that always points to one particular island?",
+  "a": "Eternal Pose",
+  "accept": [
+   "Eternal Log Pose"
+  ],
+  "src": "Ch. 113",
+  "verified": true,
+  "id": "whisky-peak-037"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 3,
+  "q": "What animal does the mysterious woman ride when she leaves the ship?",
+  "a": "Turtle",
+  "accept": [
+   "A turtle",
+   "Giant turtle",
+   "Sea turtle"
+  ],
+  "src": "Ch. 114",
+  "verified": true,
+  "id": "whisky-peak-038"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "The hunters want the Straw Hats' captain alive, because he is worth what percent less if he is dead?",
+  "a": "30",
+  "accept": [
+   "30%",
+   "30 percent",
+   "Thirty",
+   "Thirty percent"
+  ],
+  "src": "Ch. 107",
+  "verified": true,
+  "id": "whisky-peak-039"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "Which agent is taken down by Mr. 5 while trying to buy Miss Wednesday time to escape?",
+  "a": "Miss Monday",
+  "accept": [
+   "Ms. Monday"
+  ],
+  "src": "Ch. 111",
+  "verified": true,
+  "id": "whisky-peak-041"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "What does Mr. 5 flick at Miss Wednesday as a bomb, which Zoro cuts with his sword?",
+  "a": "Booger",
+  "accept": [
+   "A booger",
+   "Boogers",
+   "Snot",
+   "His booger"
+  ],
+  "src": "Ch. 111",
+  "verified": true,
+  "id": "whisky-peak-042"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "Which Devil Fruit did Mr. 5's partner eat? (Japanese name)",
+  "a": "Kiro Kiro no Mi",
+  "accept": [
+   "Kiro Kiro",
+   "Kilo Kilo Fruit",
+   "Kilo Kilo no Mi"
+  ],
+  "src": "Ch. 112",
+  "verified": true,
+  "id": "whisky-peak-043"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "What is the heaviest weight, in kilograms, that Mr. 5's partner can make herself?",
+  "a": "10,000",
+  "accept": [
+   "10000",
+   "10,000 kg",
+   "Ten thousand",
+   "10 tons",
+   "Ten tons"
+  ],
+  "src": "Ch. 112",
+  "verified": true,
+  "id": "whisky-peak-044"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "What does the Unlucky named Mr. 13 quickly make so the Straw Hats who heard the secret can be hunted down?",
+  "a": "Drawings",
+  "accept": [
+   "Sketches",
+   "Drawings of their faces",
+   "Portraits",
+   "Pictures",
+   "A drawing",
+   "A sketch",
+   "Sketches of their faces"
+  ],
+  "src": "Ch. 113",
+  "verified": true,
+  "id": "whisky-peak-045"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "To act as a decoy and draw the enemy away, the loyal bodyguard disguises himself as whom?",
+  "a": "Vivi",
+  "accept": [
+   "Princess Vivi",
+   "Nefertari Vivi",
+   "The princess",
+   "Princess"
+  ],
+  "src": "Ch. 113",
+  "verified": true,
+  "id": "whisky-peak-046"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "About how many agents does the secret organization have in total?",
+  "a": "2,000",
+  "accept": [
+   "2000",
+   "Two thousand"
+  ],
+  "src": "Ch. 114",
+  "verified": true,
+  "id": "whisky-peak-047"
+ },
+ {
+  "arc": "whisky-peak",
+  "lvl": 4,
+  "q": "What code name does the mysterious woman who is the boss's partner go by?",
+  "a": "Miss All Sunday",
+  "accept": [
+   "Ms. All Sunday",
+   "All Sunday"
+  ],
+  "src": "Ch. 114",
+  "verified": true,
+  "id": "whisky-peak-048"
+ }
+]
