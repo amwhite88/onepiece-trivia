@@ -1,0 +1,874 @@
+[
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "What kind of long-extinct animals roam the jungle on this island?",
+  "a": "Dinosaurs",
+  "accept": [
+   "Dinosaur",
+   "Dinos"
+  ],
+  "src": "Ch. 115",
+  "verified": true,
+  "id": "little-garden-001"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "What kind of contest do Zoro and Sanji start as they head ashore?",
+  "a": "Hunting",
+  "accept": [
+   "Hunt",
+   "Hunting contest",
+   "A hunting contest",
+   "Catch the biggest animal",
+   "Get the most meat",
+   "Bring back the most meat",
+   "Who can hunt the biggest animal"
+  ],
+  "src": "Ch. 115",
+  "verified": true,
+  "id": "little-garden-002"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "While Luffy is out exploring, what does a huge long-necked dinosaur do to him?",
+  "a": "Swallows him",
+  "accept": [
+   "Swallowed him",
+   "Swallows",
+   "Swallow",
+   "Eats him",
+   "Ate him",
+   "Eats",
+   "Gulps him down"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-003"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "When the mastermind fills the woods with copies of himself, how does Luffy say he picked the real one?",
+  "a": "Instinct",
+  "accept": [
+   "Instincts",
+   "His instinct",
+   "Gut feeling",
+   "A hunch",
+   "Intuition"
+  ],
+  "src": "Ch. 126",
+  "verified": true,
+  "id": "little-garden-004"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "The little girl agent's powers of suggestion work through what art supply that she brushes on people and things?",
+  "a": "Paint",
+  "accept": [
+   "Paints",
+   "Colors",
+   "Colours",
+   "Painting"
+  ],
+  "src": "Ch. 124",
+  "verified": true,
+  "id": "little-garden-005"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "Watching the two huge warriors, Usopp dreams of becoming a brave warrior of what?",
+  "a": "The sea",
+  "accept": [
+   "Sea",
+   "Ocean",
+   "The ocean"
+  ],
+  "src": "Ch. 117",
+  "verified": true,
+  "id": "little-garden-006"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "While his friends are in deadly danger, the little girl agent gets Luffy to sit down with her and enjoy what hot drink?",
+  "a": "Tea",
+  "accept": [
+   "Green tea"
+  ],
+  "src": "Ch. 124",
+  "verified": true,
+  "id": "little-garden-007"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "The mastermind builds himself a suit of armor. What substance is it made from?",
+  "a": "Wax",
+  "accept": [
+   "Candle wax",
+   "His wax"
+  ],
+  "src": "Ch. 125",
+  "verified": true,
+  "id": "little-garden-008"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "Who is enjoying a drink in the enemy's jungle hideout when a call comes in?",
+  "a": "Sanji",
+  "accept": [
+   "Mr. Prince"
+  ],
+  "src": "Ch. 126",
+  "verified": true,
+  "id": "little-garden-009"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "After leaving the island, which crew member suddenly collapses on the deck?",
+  "a": "Nami",
+  "accept": [],
+  "src": "Ch. 129",
+  "verified": true,
+  "id": "little-garden-011"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "Which illness sign tells Vivi that something is badly wrong with the crewmate who collapsed?",
+  "a": "Fever",
+  "accept": [
+   "A fever",
+   "High fever",
+   "A high fever",
+   "Temperature",
+   "High temperature"
+  ],
+  "src": "Ch. 129",
+  "verified": true,
+  "id": "little-garden-012"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "Luffy is not worried about one of the mastermind's blocks stuck on his arm. He uses it as what kind of tool in his attack?",
+  "a": "Hammer",
+  "accept": [
+   "A hammer"
+  ],
+  "src": "Ch. 123",
+  "verified": true,
+  "id": "little-garden-013"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What is the name of the giant who becomes friends with Luffy and Vivi at his home?",
+  "a": "Dorry",
+  "accept": [
+   "Dory",
+   "Dorrie"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-014"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What is the name of the giant who first appears beside the Going Merry?",
+  "a": "Brogy",
+  "accept": [
+   "Broggy",
+   "Brogi"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-015"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What kind of drink does the giant at the ship ask Nami and Usopp for?",
+  "a": "Booze",
+  "accept": [
+   "Rum",
+   "Liquor",
+   "Alcohol",
+   "Sake",
+   "Grog",
+   "Whiskey",
+   "Whisky",
+   "Ale",
+   "A drink"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-016"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "How long must the crew wait on this island for their compass to set?",
+  "a": "One year",
+  "accept": [
+   "1 year",
+   "A year",
+   "A whole year",
+   "12 months"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-017"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "About how many years have the two giants been fighting each other?",
+  "a": "100",
+  "accept": [
+   "One hundred",
+   "A hundred",
+   "Hundred",
+   "100 years",
+   "A century",
+   "Century"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-018"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What natural event is the signal for the giants to start fighting?",
+  "a": "Volcano eruption",
+  "accept": [
+   "A volcano erupting",
+   "Eruption",
+   "Volcano",
+   "The volcano erupts",
+   "Volcanic eruption",
+   "When the volcano erupts"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-019"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What is the name of the giants' home village?",
+  "a": "Elbaf",
+  "accept": [
+   "Elbaph",
+   "Elbof"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-020"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "Which code-named agent is sent to the island to take over after Mr. 5's failure?",
+  "a": "Mr. 3",
+  "accept": [
+   "Mr 3",
+   "Mister 3",
+   "Mr Three",
+   "Mister Three"
+  ],
+  "src": "Ch. 117",
+  "verified": true,
+  "id": "little-garden-021"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What is the code name of the young girl who partners with the mastermind sent to the island?",
+  "a": "Miss Goldenweek",
+  "accept": [
+   "Goldenweek",
+   "Miss Golden Week",
+   "Golden Week",
+   "Ms. Goldenweek"
+  ],
+  "src": "Ch. 117",
+  "verified": true,
+  "id": "little-garden-022"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What did the saboteur secretly put into the giant's drink?",
+  "a": "A bomb",
+  "accept": [
+   "Bomb",
+   "Explosive",
+   "Explosives",
+   "Dynamite",
+   "Gunpowder"
+  ],
+  "src": "Ch. 118",
+  "verified": true,
+  "id": "little-garden-023"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "The mastermind traps his prisoners on a giant version of what object, so they slowly turn into statues?",
+  "a": "Candle",
+  "accept": [
+   "Candelabra",
+   "Candle stand",
+   "Candlestick",
+   "Cake",
+   "Birthday cake",
+   "Candle cake"
+  ],
+  "src": "Ch. 121",
+  "verified": true,
+  "id": "little-garden-025"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "Ready to fight even without them, what part of his body does Zoro decide to cut off to escape?",
+  "a": "His legs",
+  "accept": [
+   "Legs",
+   "Feet",
+   "His feet"
+  ],
+  "src": "Ch. 122",
+  "verified": true,
+  "id": "little-garden-026"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "When the little girl agent's yellow mark hits him, what can Luffy not stop doing?",
+  "a": "Laughing",
+  "accept": [
+   "Laugh",
+   "Laughter",
+   "Giggling"
+  ],
+  "src": "Ch. 124",
+  "verified": true,
+  "id": "little-garden-027"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What heats up and defeats the mastermind's creations, as Usopp realizes?",
+  "a": "Fire",
+  "accept": [
+   "Heat",
+   "Flames",
+   "Flame",
+   "Fire and heat"
+  ],
+  "src": "Ch. 125",
+  "verified": true,
+  "id": "little-garden-028"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "What hot sauce does Usopp sneak into the shot that Mr. 5 gulps down?",
+  "a": "Tabasco",
+  "accept": [
+   "Tabasco sauce",
+   "Tabasco star"
+  ],
+  "src": "Ch. 126",
+  "verified": true,
+  "id": "little-garden-029"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Besides catching Vivi, the agents learn the giants are worth money. How many berries is the bounty on each giant?",
+  "a": "100 million",
+  "accept": [
+   "100,000,000",
+   "One hundred million",
+   "A hundred million",
+   "100000000 berries",
+   "100 million berries"
+  ],
+  "src": "Ch. 118",
+  "verified": true,
+  "id": "little-garden-031"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Which of Luffy's rubber attacks finally knocks down the furious giant who blames him for his injuries?",
+  "a": "Gomu Gomu no Rocket",
+  "accept": [
+   "Gum Gum Rocket",
+   "Rocket",
+   "Gomu Gomu Rocket"
+  ],
+  "src": "Ch. 118",
+  "verified": true,
+  "id": "little-garden-032"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "What kind of blades, shaped from his own power, does the mastermind drive through a fallen giant's hands and feet?",
+  "a": "Swords",
+  "accept": [
+   "Sword",
+   "Wax swords",
+   "Knives",
+   "Knife",
+   "Wax knives",
+   "Blades",
+   "Stakes"
+  ],
+  "src": "Ch. 122",
+  "verified": true,
+  "id": "little-garden-034"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Which color of the little girl agent's marks makes Luffy go against what his friends ask?",
+  "a": "Black",
+  "accept": [],
+  "src": "Ch. 124",
+  "verified": true,
+  "id": "little-garden-035"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Which color of mark makes Luffy attack only that spot, like a bull?",
+  "a": "Red",
+  "accept": [],
+  "src": "Ch. 124",
+  "verified": true,
+  "id": "little-garden-036"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Which color of mark makes Luffy so calm that he loses the will to fight?",
+  "a": "Green",
+  "accept": [],
+  "src": "Ch. 124",
+  "verified": true,
+  "id": "little-garden-037"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "What snack does the little girl agent love to munch on, even during a fight?",
+  "a": "Rice crackers",
+  "accept": [
+   "Rice cracker",
+   "Senbei",
+   "Crackers"
+  ],
+  "src": "Ch. 124",
+  "verified": true,
+  "id": "little-garden-038"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "To make his trap-melting plan burn, what does Usopp put on the thing Karoo drags around?",
+  "a": "Oil",
+  "accept": [],
+  "src": "Ch. 125",
+  "verified": true,
+  "id": "little-garden-039"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "What does Usopp give Karoo to run around the trap as part of his plan?",
+  "a": "Rope",
+  "accept": [
+   "A rope"
+  ],
+  "src": "Ch. 125",
+  "verified": true,
+  "id": "little-garden-040"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "In a last-ditch move, Mr. 5 grabs Usopp by the neck. What part of himself is he about to blow up?",
+  "a": "His whole body",
+  "accept": [
+   "Whole body",
+   "Entire body",
+   "His entire body",
+   "His body",
+   "Body",
+   "Everything",
+   "All of him"
+  ],
+  "src": "Ch. 126",
+  "verified": true,
+  "id": "little-garden-041"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Which Marine captain hears a recording of the boss's phone call?",
+  "a": "Smoker",
+  "accept": [
+   "Captain Smoker"
+  ],
+  "src": "Ch. 128",
+  "verified": true,
+  "id": "little-garden-042"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "What kind of giant creature is the Island Eater that swallows the Going Merry?",
+  "a": "Goldfish",
+  "accept": [
+   "A goldfish",
+   "Gold fish",
+   "Fish",
+   "A giant goldfish",
+   "Giant goldfish"
+  ],
+  "src": "Ch. 129",
+  "verified": true,
+  "id": "little-garden-043"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "What is the name of the book Nami remembers that tells about this island?",
+  "a": "Brag Men",
+  "accept": [
+   "Bragmen"
+  ],
+  "src": "Ch. 115",
+  "verified": true,
+  "id": "little-garden-044"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "Which explorer wrote that for its inhabitants this island is just a little garden?",
+  "a": "Louis Arnote",
+  "accept": [
+   "Louis Arnot",
+   "Arnote",
+   "Arnot"
+  ],
+  "src": "Ch. 115",
+  "verified": true,
+  "id": "little-garden-045"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "Besides dinosaurs, what spiral-shelled prehistoric sea creature still lives on this island?",
+  "a": "Ammonite",
+  "accept": [
+   "An ammonite"
+  ],
+  "src": "Ch. 115",
+  "verified": true,
+  "id": "little-garden-046"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "The giants' duel ends in a tie yet again at the start of this arc. Counting that one, how many ties had there been?",
+  "a": "73,466",
+  "accept": [
+   "73466"
+  ],
+  "src": "Ch. 117",
+  "verified": true,
+  "id": "little-garden-047"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "The crew learns the hard way that many visitors never leave. What do they find lying around the island as proof?",
+  "a": "Human bones",
+  "accept": [
+   "Bones",
+   "Skeletons",
+   "Human skeletons"
+  ],
+  "src": "Ch. 117",
+  "verified": true,
+  "id": "little-garden-048"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "Giants live how many times as long as ordinary humans?",
+  "a": "Three",
+  "accept": [
+   "3",
+   "Three times",
+   "3 times",
+   "Triple",
+   "Thrice"
+  ],
+  "src": "Ch. 116",
+  "verified": true,
+  "id": "little-garden-049"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "What is the Japanese name of the Devil Fruit the mastermind ate?",
+  "a": "Doru Doru no Mi",
+  "accept": [
+   "Dorudoru no Mi",
+   "Doru Doru Fruit"
+  ],
+  "src": "Ch. 122",
+  "verified": true,
+  "id": "little-garden-050"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "When defending himself, what iron-hard barrier can the mastermind raise in front of him?",
+  "a": "A wall",
+  "accept": [
+   "Wall",
+   "Wax wall",
+   "A wax wall"
+  ],
+  "src": "Ch. 123",
+  "verified": true,
+  "id": "little-garden-051"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "What is the name of the battle armor that the mastermind calls his secret weapon?",
+  "a": "Candle Champion",
+  "accept": [
+   "Champion",
+   "Wax Champion",
+   "Candle Champ"
+  ],
+  "src": "Ch. 125",
+  "verified": true,
+  "id": "little-garden-052"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "What Baroque Works agent is being held prisoner aboard the Marine ship?",
+  "a": "Mr. 11",
+  "accept": [
+   "Mr 11",
+   "Mister 11",
+   "Mr Eleven"
+  ],
+  "src": "Ch. 128",
+  "verified": true,
+  "id": "little-garden-053"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "What kind of special snail do the Marines use to secretly listen in on calls?",
+  "a": "Black Den Den Mushi",
+  "accept": [
+   "Black transponder snail",
+   "Black",
+   "Black snail",
+   "Kuro Den Den Mushi"
+  ],
+  "src": "Ch. 128",
+  "verified": true,
+  "id": "little-garden-054"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "Whom does the boss order to be sent to the island to get rid of the agent he thinks lied to him?",
+  "a": "Mr. 2",
+  "accept": [
+   "Mr 2",
+   "Mister 2",
+   "Mr Two",
+   "Mr. 2 Bon Clay"
+  ],
+  "src": "Ch. 127",
+  "verified": true,
+  "id": "little-garden-055"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "What do the two giants sacrifice to blast the Island Eater open and free the ship?",
+  "a": "Their weapons",
+  "accept": [
+   "Weapons",
+   "Sword and axe",
+   "Their sword and axe",
+   "Axe and sword"
+  ],
+  "src": "Ch. 129",
+  "verified": true,
+  "id": "little-garden-056"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "Long ago, the giants' argument started over which of them had brought down the bigger what?",
+  "a": "Sea Kings",
+  "accept": [
+   "Sea King",
+   "Sea monsters",
+   "Sea monster"
+  ],
+  "src": "Ch. 129",
+  "verified": true,
+  "id": "little-garden-057"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Karoo is beaten badly because he refuses to do what, which would have lured the princess into a trap?",
+  "a": "Cry out",
+  "accept": [
+   "Cry",
+   "Crying",
+   "Scream",
+   "Yell",
+   "Call for help",
+   "Make a noise",
+   "Make a sound",
+   "Squawk",
+   "Quack",
+   "Call her",
+   "Call out",
+   "Call for Vivi",
+   "Call Vivi",
+   "Shout"
+  ],
+  "src": "Ch. 120",
+  "verified": true,
+  "id": "little-garden-058"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 3,
+  "q": "Posing as the mastermind on the phone, what false news about the Straw Hats is given to the big boss?",
+  "a": "They are dead",
+  "accept": [
+   "They're dead",
+   "Dead",
+   "They died",
+   "Killed",
+   "They were killed",
+   "He killed them",
+   "I killed them",
+   "They were all killed",
+   "Defeated",
+   "They were defeated"
+  ],
+  "src": "Ch. 127",
+  "verified": true,
+  "id": "little-garden-059"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "Which of the Straw Hats' meals does Sanji pack for Luffy to take exploring: a pirate's what?",
+  "a": "Lunch",
+  "accept": [
+   "Lunchbox",
+   "Lunch box",
+   "Pirate lunch",
+   "Bento",
+   "Pirate bento",
+   "Box lunch"
+  ],
+  "src": "Ch. 115",
+  "verified": true,
+  "id": "little-garden-061"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "After the long duel is finally decided, how does the winning giant react, even as he celebrates?",
+  "a": "He cries",
+  "accept": [
+   "Cries",
+   "Crying",
+   "Weeps",
+   "He weeps",
+   "Tears",
+   "He is crying",
+   "Sad"
+  ],
+  "src": "Ch. 120",
+  "verified": true,
+  "id": "little-garden-062"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 1,
+  "q": "To escape past the Island Eater, the giants tell the crew to steer in what direction, no matter what?",
+  "a": "Straight ahead",
+  "accept": [
+   "Straight",
+   "Forward",
+   "Forwards",
+   "Ahead",
+   "Straight on"
+  ],
+  "src": "Ch. 129",
+  "verified": true,
+  "id": "little-garden-063"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 2,
+  "q": "Besides Luffy, which crew member insists on sailing straight into the monster's mouth, trusting the giants?",
+  "a": "Usopp",
+  "accept": [
+   "Ussop"
+  ],
+  "src": "Ch. 129",
+  "verified": true,
+  "id": "little-garden-064"
+ },
+ {
+  "arc": "little-garden",
+  "lvl": 4,
+  "q": "Miss Valentine rises into the air to finish off Usopp with an attack named after what execution device?",
+  "a": "Guillotine",
+  "accept": [
+   "A guillotine",
+   "10,000 Kilo Guillotine"
+  ],
+  "src": "Ch. 126",
+  "verified": true,
+  "id": "little-garden-068"
+ }
+]
